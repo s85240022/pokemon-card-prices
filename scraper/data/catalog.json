@@ -70,6 +70,69 @@
    },
    "release": "2026-09-16",
    "official": 103,
+   "done": true
+  },
+  "M1S": {
+   "name": {
+    "jp": "メガシンフォニア",
+    "tw": null
+   },
+   "release": "2025-08-01",
+   "official": 63,
+   "done": true
+  },
+  "SV1V": {
+   "name": {
+    "jp": "バイオレットex",
+    "tw": "紫ex"
+   },
+   "release": "2023-01-20",
+   "official": 78,
+   "done": true
+  },
+  "SV2P": {
+   "name": {
+    "jp": "スノーハザード",
+    "tw": "冰雪險境"
+   },
+   "release": "2023-04-14",
+   "official": 71,
+   "done": true
+  },
+  "SV7": {
+   "name": {
+    "jp": "ステラミラクル",
+    "tw": "星晶奇跡"
+   },
+   "release": "2024-07-19",
+   "official": 102,
+   "done": true
+  },
+  "SV4K": {
+   "name": {
+    "jp": "古代の咆哮",
+    "tw": "古代咆哮"
+   },
+   "release": "2023-10-27",
+   "official": 66,
+   "done": true
+  },
+  "SV8": {
+   "name": {
+    "jp": "超電ブレイカー",
+    "tw": "超電突圍"
+   },
+   "release": "2024-10-18",
+   "official": 106,
+   "done": true
+  },
+  "SV11W": {
+   "name": {
+    "jp": "ホワイトフレア",
+    "tw": null
+   },
+   "release": "2025-06-06",
+   "official": 86,
    "done": false
   }
  },
@@ -33246,7 +33309,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-112": {
    "id": "M5-112",
@@ -33271,7 +33335,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-113": {
    "id": "M5-113",
@@ -33296,7 +33361,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-114": {
    "id": "M5-114",
@@ -33321,7 +33387,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-115": {
    "id": "M5-115",
@@ -33346,7 +33413,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-116": {
    "id": "M5-116",
@@ -33371,7 +33439,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-117": {
    "id": "M5-117",
@@ -33396,7 +33465,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M5-118": {
    "id": "M5-118",
@@ -33421,7 +33491,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-077": {
    "id": "M6-077",
@@ -33545,7 +33616,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-081": {
    "id": "M6-081",
@@ -33834,7 +33906,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-090": {
    "id": "M6-090",
@@ -33925,7 +33998,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-093": {
    "id": "M6-093",
@@ -33950,7 +34024,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-094": {
    "id": "M6-094",
@@ -34008,7 +34083,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-096": {
    "id": "M6-096",
@@ -34099,7 +34175,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-099": {
    "id": "M6-099",
@@ -34190,7 +34267,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-102": {
    "id": "M6-102",
@@ -34215,7 +34293,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-103": {
    "id": "M6-103",
@@ -34273,7 +34352,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-105": {
    "id": "M6-105",
@@ -34298,7 +34378,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-106": {
    "id": "M6-106",
@@ -34323,7 +34404,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-107": {
    "id": "M6-107",
@@ -34348,7 +34430,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-108": {
    "id": "M6-108",
@@ -34373,7 +34456,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-109": {
    "id": "M6-109",
@@ -34398,7 +34482,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-110": {
    "id": "M6-110",
@@ -34423,7 +34508,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-111": {
    "id": "M6-111",
@@ -34448,7 +34534,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-112": {
    "id": "M6-112",
@@ -34473,7 +34560,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6-113": {
    "id": "M6-113",
@@ -34498,7 +34586,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-081": {
    "id": "M2-081",
@@ -34589,7 +34678,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-084": {
    "id": "M2-084",
@@ -35175,7 +35265,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-102": {
    "id": "M2-102",
@@ -35266,7 +35357,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-105": {
    "id": "M2-105",
@@ -35291,7 +35383,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-106": {
    "id": "M2-106",
@@ -35349,7 +35442,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-108": {
    "id": "M2-108",
@@ -35374,7 +35468,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M2-109": {
    "id": "M2-109",
@@ -35663,7 +35758,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-105": {
    "id": "M6a-105",
@@ -35688,7 +35784,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-106": {
    "id": "M6a-106",
@@ -35713,7 +35810,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-107": {
    "id": "M6a-107",
@@ -35738,7 +35836,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-108": {
    "id": "M6a-108",
@@ -35763,7 +35862,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-109": {
    "id": "M6a-109",
@@ -35788,7 +35888,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-110": {
    "id": "M6a-110",
@@ -35813,7 +35914,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-111": {
    "id": "M6a-111",
@@ -35838,7 +35940,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-112": {
    "id": "M6a-112",
@@ -35863,7 +35966,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-113": {
    "id": "M6a-113",
@@ -35888,7 +35992,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-114": {
    "id": "M6a-114",
@@ -35913,7 +36018,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-115": {
    "id": "M6a-115",
@@ -35938,7 +36044,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-116": {
    "id": "M6a-116",
@@ -35963,7 +36070,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-117": {
    "id": "M6a-117",
@@ -35988,7 +36096,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-118": {
    "id": "M6a-118",
@@ -36013,7 +36122,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-119": {
    "id": "M6a-119",
@@ -36038,7 +36148,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-120": {
    "id": "M6a-120",
@@ -36063,7 +36174,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-121": {
    "id": "M6a-121",
@@ -36088,7 +36200,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-122": {
    "id": "M6a-122",
@@ -36113,7 +36226,8 @@
     }
    },
    "added": "2026-12-04",
-   "en": null
+   "en": null,
+   "en_checked": "2026-12-04"
   },
   "M6a-123": {
    "id": "M6a-123",
@@ -36138,7 +36252,7808 @@
     }
    },
    "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-124": {
+   "id": "M6a-124",
+   "set": "M6a",
+   "localId": "124",
+   "no": "124/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Fuecoco ex",
+   "name": {
+    "jp": "ホゲータex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/21757571-c400-47ec-b728-9cf328f1553a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 891192,
+     "pid": 1027407
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-125": {
+   "id": "M6a-125",
+   "set": "M6a",
+   "localId": "125",
+   "no": "125/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Greninja ex",
+   "name": {
+    "jp": "ゲッコウガex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/7a4e9e31-0044-4315-a5a2-533a1ca41507.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 891193,
+     "pid": 1027408
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-126": {
+   "id": "M6a-126",
+   "set": "M6a",
+   "localId": "126",
+   "no": "126/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Pikachu ex",
+   "name": {
+    "jp": "ピカチュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/6cce5089-c05a-47ab-8da2-02d22ab98861.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 882279,
+     "pid": 1017195
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-127": {
+   "id": "M6a-127",
+   "set": "M6a",
+   "localId": "127",
+   "no": "127/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Pikachu ex",
+   "name": {
+    "jp": "ピカチュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/a0163a22-6e45-41dc-8203-a5dd647af7ef.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 882280,
+     "pid": 1017196
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-128": {
+   "id": "M6a-128",
+   "set": "M6a",
+   "localId": "128",
+   "no": "128/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Mewtwo ex",
+   "name": {
+    "jp": "ミュウツーex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/de8e0d63-9b7e-435c-a719-1f91600ef420.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 896990,
+     "pid": 1033785
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-129": {
+   "id": "M6a-129",
+   "set": "M6a",
+   "localId": "129",
+   "no": "129/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Mew ex",
+   "name": {
+    "jp": "ミュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/1be22cfc-b301-4083-971d-06fc5878c844.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 896991,
+     "pid": 1033786
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-130": {
+   "id": "M6a-130",
+   "set": "M6a",
+   "localId": "130",
+   "no": "130/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Sylveon ex",
+   "name": {
+    "jp": "ニンフィアex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/db1fb87a-852a-4735-90f4-e8ae1218ac20.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 891194,
+     "pid": 1027409
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-131": {
+   "id": "M6a-131",
+   "set": "M6a",
+   "localId": "131",
+   "no": "131/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Gengar ex",
+   "name": {
+    "jp": "ゲンガーex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/f803b03b-76e1-4148-a0f0-8ccc062112ba.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 896992,
+     "pid": 1033787
+    }
+   },
+   "added": "2026-12-04",
+   "en": null,
+   "en_checked": "2026-12-04"
+  },
+  "M6a-132": {
+   "id": "M6a-132",
+   "set": "M6a",
+   "localId": "132",
+   "no": "132/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Jirachi ex",
+   "name": {
+    "jp": "ジラーチex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/1f01e4b4-9b34-434c-949c-b44c988300d9.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 891195,
+     "pid": 1027410
+    }
+   },
+   "added": "2026-12-04",
    "en": null
+  },
+  "M6a-133": {
+   "id": "M6a-133",
+   "set": "M6a",
+   "localId": "133",
+   "no": "133/103",
+   "release": "2026-09-16",
+   "rarity": "SAR",
+   "en_name": "Salamence ex",
+   "name": {
+    "jp": "ボーマンダex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/cc944cbf-da9f-4b33-a2db-d68bdffdf38f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 891196,
+     "pid": 1027411
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-134": {
+   "id": "M6a-134",
+   "set": "M6a",
+   "localId": "134",
+   "no": "134/103",
+   "release": "2026-09-16",
+   "rarity": "FUR",
+   "en_name": "Mewtwo ex",
+   "name": {
+    "jp": "ミュウツーex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/433c88d9-e3d7-47c1-a98e-b25b81ec698d.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 881428,
+     "pid": 1016244
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-135": {
+   "id": "M6a-135",
+   "set": "M6a",
+   "localId": "135",
+   "no": "135/103",
+   "release": "2026-09-16",
+   "rarity": "FUR",
+   "en_name": "Mew ex",
+   "name": {
+    "jp": "ミュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/4bfe7bdb-4f7e-4398-9689-334e15831532.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 881429,
+     "pid": 1016245
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-136": {
+   "id": "M6a-136",
+   "set": "M6a",
+   "localId": "136",
+   "no": "136/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ピカチュウ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/8987def8-62c9-4f2b-8174-29bd6c2729a7.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 886016,
+     "pid": 1021611
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-137": {
+   "id": "M6a-137",
+   "set": "M6a",
+   "localId": "137",
+   "no": "137/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "リザードン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/109801d8-35b0-43b3-80e9-805201c63e52.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 882281,
+     "pid": 1017197
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-138": {
+   "id": "M6a-138",
+   "set": "M6a",
+   "localId": "138",
+   "no": "138/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "カスミ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/2576f788-4864-40e9-99c5-9a2c6799874a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892638,
+     "pid": 1029058
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-139": {
+   "id": "M6a-139",
+   "set": "M6a",
+   "localId": "139",
+   "no": "139/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "エリカのプリン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/c6090361-d8fd-46ef-a5f3-f14dab9433cb.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892639,
+     "pid": 1029059
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-140": {
+   "id": "M6a-140",
+   "set": "M6a",
+   "localId": "140",
+   "no": "140/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ニューラ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/dc808b50-c877-45e1-83fa-84889260c9f2.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892640,
+     "pid": 1029060
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-141": {
+   "id": "M6a-141",
+   "set": "M6a",
+   "localId": "141",
+   "no": "141/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ひかるセレビィ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/72ef6cdd-57fd-4306-ad39-2c860ddda885.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892641,
+     "pid": 1029061
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-142": {
+   "id": "M6a-142",
+   "set": "M6a",
+   "localId": "142",
+   "no": "142/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ルギア",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ac7d4dc8-b640-45ad-ac37-55a86496fce9.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 886017,
+     "pid": 1021612
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-143": {
+   "id": "M6a-143",
+   "set": "M6a",
+   "localId": "143",
+   "no": "143/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "エネコロロ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/09985f01-f412-4fe7-a4f3-edd30a14d170.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892642,
+     "pid": 1029062
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-144": {
+   "id": "M6a-144",
+   "set": "M6a",
+   "localId": "144",
+   "no": "144/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "わるいバンギラス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/8ee16b14-fefb-467f-8616-da6209d0d18f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 884224,
+     "pid": 1019437
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-145": {
+   "id": "M6a-145",
+   "set": "M6a",
+   "localId": "145",
+   "no": "145/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ハッサムex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/767f2326-2e7d-4df6-9795-9e11951fa6a8.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892643,
+     "pid": 1029063
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-146": {
+   "id": "M6a-146",
+   "set": "M6a",
+   "localId": "146",
+   "no": "146/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "メタグロス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/556e8bfd-e16b-452e-aa7d-4a8a5a651a4c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892644,
+     "pid": 1029064
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-147": {
+   "id": "M6a-147",
+   "set": "M6a",
+   "localId": "147",
+   "no": "147/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "パルキア",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/0c0a5627-c4b9-4b88-9477-762a2a6ea58a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892645,
+     "pid": 1029065
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-148": {
+   "id": "M6a-148",
+   "set": "M6a",
+   "localId": "148",
+   "no": "148/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ユクシー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/81308816-ed33-48cd-8e7a-8573512bdc10.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892646,
+     "pid": 1029066
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-149": {
+   "id": "M6a-149",
+   "set": "M6a",
+   "localId": "149",
+   "no": "149/103",
+   "release": "2026-09-16",
+   "rarity": "G",
+   "en_name": "Crobat",
+   "name": {
+    "jp": "クロバットG",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/cc06c573-ea56-4889-9228-9a84f8d9113a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892647,
+     "pid": 1029067
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-150": {
+   "id": "M6a-150",
+   "set": "M6a",
+   "localId": "150",
+   "no": "150/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ゲンガー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/3407cc6f-adb3-484e-a6eb-a8dcf6bb4f60.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892648,
+     "pid": 1029068
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-151": {
+   "id": "M6a-151",
+   "set": "M6a",
+   "localId": "151",
+   "no": "151/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ダークライ＆クレセリアLEGEND",
+    "tw": null
+   },
+   "image": {
+    "jp": null,
+    "tw": null
+   },
+   "snk": {},
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-152": {
+   "id": "M6a-152",
+   "set": "M6a",
+   "localId": "152",
+   "no": "152/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ダークライ＆クレセリアLEGEND",
+    "tw": null
+   },
+   "image": {
+    "jp": null,
+    "tw": null
+   },
+   "snk": {},
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-153": {
+   "id": "M6a-153",
+   "set": "M6a",
+   "localId": "153",
+   "no": "153/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "N",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/53d003ac-bc67-4044-b772-1827b867a446.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892651,
+     "pid": 1029071
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-154": {
+   "id": "M6a-154",
+   "set": "M6a",
+   "localId": "154",
+   "no": "154/103",
+   "release": "2026-09-16",
+   "rarity": "EX",
+   "en_name": "Rayquaza",
+   "name": {
+    "jp": "レックウザEX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/b98c4231-6c88-4e6e-af0c-c8387aea9f14.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892652,
+     "pid": 1029072
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-155": {
+   "id": "M6a-155",
+   "set": "M6a",
+   "localId": "155",
+   "no": "155/103",
+   "release": "2026-09-16",
+   "rarity": "EX",
+   "en_name": "Genesect",
+   "name": {
+    "jp": "ゲノセクトEX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/7d4c41d0-2829-4725-ac09-69adfae45475.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892653,
+     "pid": 1029073
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-156": {
+   "id": "M6a-156",
+   "set": "M6a",
+   "localId": "156",
+   "no": "156/103",
+   "release": "2026-09-16",
+   "rarity": "EX",
+   "en_name": "M Gardevoir",
+   "name": {
+    "jp": "サーナイトEX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/033c02df-0749-4c99-a225-aa16df490c5b.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892654,
+     "pid": 1029074
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-157": {
+   "id": "M6a-157",
+   "set": "M6a",
+   "localId": "157",
+   "no": "157/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ゲッコウガBREAK",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/5595658f-9150-40a4-9733-351788e3bcc6.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892655,
+     "pid": 1029075
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-158": {
+   "id": "M6a-158",
+   "set": "M6a",
+   "localId": "158",
+   "no": "158/103",
+   "release": "2026-09-16",
+   "rarity": "GX",
+   "en_name": "Solgaleo",
+   "name": {
+    "jp": "ソルガレオGX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/7dc83f76-9a57-458a-abb5-7843c9af744d.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892656,
+     "pid": 1029076
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-159": {
+   "id": "M6a-159",
+   "set": "M6a",
+   "localId": "159",
+   "no": "159/103",
+   "release": "2026-09-16",
+   "rarity": "GX",
+   "en_name": "Buzzwole",
+   "name": {
+    "jp": "マッシブーンGX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/538627e6-7621-4fe7-bddb-f853a050b34d.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892657,
+     "pid": 1029077
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-160": {
+   "id": "M6a-160",
+   "set": "M6a",
+   "localId": "160",
+   "no": "160/103",
+   "release": "2026-09-16",
+   "rarity": "GX",
+   "en_name": "Pikachu & Zekrom",
+   "name": {
+    "jp": "ピカチュウ&ゼクロムGX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e33dbb90-05f4-4ed4-9cf3-6424d2286623.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 882282,
+     "pid": 1017198
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-161": {
+   "id": "M6a-161",
+   "set": "M6a",
+   "localId": "161",
+   "no": "161/103",
+   "release": "2026-09-16",
+   "rarity": "V",
+   "en_name": "Zacian",
+   "name": {
+    "jp": "ザシアンV",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/17d3e449-8f4d-4863-920f-b7651db43dc2.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892658,
+     "pid": 1029078
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-162": {
+   "id": "M6a-162",
+   "set": "M6a",
+   "localId": "162",
+   "no": "162/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "ライコウ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/c7904004-b15c-4377-a96e-f63d99662f5c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892659,
+     "pid": 1029079
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-163": {
+   "id": "M6a-163",
+   "set": "M6a",
+   "localId": "163",
+   "no": "163/103",
+   "release": "2026-09-16",
+   "rarity": "VMAX",
+   "en_name": "Mew",
+   "name": {
+    "jp": "ミュウVMAX",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/2302da45-e2e6-466f-a661-30bd37218a71.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 886018,
+     "pid": 1021613
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-164": {
+   "id": "M6a-164",
+   "set": "M6a",
+   "localId": "164",
+   "no": "164/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "アルセウスVSTAR",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/72c2711b-0bc5-4516-b83f-7d456241aa24.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 892660,
+     "pid": 1029080
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M6a-165": {
+   "id": "M6a-165",
+   "set": "M6a",
+   "localId": "165",
+   "no": "165/103",
+   "release": "2026-09-16",
+   "rarity": null,
+   "en_name": null,
+   "name": {
+    "jp": "コイキング",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/9d4bad32-28ec-40e5-a17f-23dac8c9063a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 886019,
+     "pid": 1021614
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M1S-064": {
+   "id": "M1S-064",
+   "set": "M1S",
+   "localId": "064",
+   "no": "064/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Shuckle",
+   "name": {
+    "jp": "ツボツボ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/32725229-d91d-4bae-9567-3d34b6d35dbd.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664111,
+     "pid": 767173
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-136",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Shuckle",
+    "no": "136/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/136/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-065": {
+   "id": "M1S-065",
+   "set": "M1S",
+   "localId": "065",
+   "no": "065/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Ninjask",
+   "name": {
+    "jp": "テッカニン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/f7b31999-949d-49e4-b117-67300bd65b90.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664112,
+     "pid": 767174
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-137",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Ninjask",
+    "no": "137/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/137/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-066": {
+   "id": "M1S-066",
+   "set": "M1S",
+   "localId": "066",
+   "no": "066/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Litleo",
+   "name": {
+    "jp": "シシコ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/3e3553a3-f417-4c67-b11d-f5d4116a4b2e.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 663639,
+     "pid": 766627
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-139",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Litleo",
+    "no": "139/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/139/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-067": {
+   "id": "M1S-067",
+   "set": "M1S",
+   "localId": "067",
+   "no": "067/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Snover",
+   "name": {
+    "jp": "ユキカブリ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/db3d9e77-f138-40d7-a937-f56c4f9a0326.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664113,
+     "pid": 767175
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-140",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Snover",
+    "no": "140/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/140/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-068": {
+   "id": "M1S-068",
+   "set": "M1S",
+   "localId": "068",
+   "no": "068/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Clawitzer",
+   "name": {
+    "jp": "ブロスター",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ffac41fc-b7ed-459f-b4e7-1b5f06fbc035.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664114,
+     "pid": 767176
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-141",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Clawitzer",
+    "no": "141/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/141/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-069": {
+   "id": "M1S-069",
+   "set": "M1S",
+   "localId": "069",
+   "no": "069/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Inteleon",
+   "name": {
+    "jp": "インテレオン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/bd6e2ef8-71ec-458d-8ef0-fbbe7e5096f1.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 662218,
+     "pid": 764991
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-142",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Inteleon",
+    "no": "142/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/142/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-070": {
+   "id": "M1S-070",
+   "set": "M1S",
+   "localId": "070",
+   "no": "070/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Helioptile",
+   "name": {
+    "jp": "エリキテル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/f07c69a6-bfd8-461a-b9ac-d45c03326610.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664115,
+     "pid": 767177
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-143",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Helioptile",
+    "no": "143/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/143/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-071": {
+   "id": "M1S-071",
+   "set": "M1S",
+   "localId": "071",
+   "no": "071/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Alakazam",
+   "name": {
+    "jp": "フーディン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/53b02b7f-5b4b-48b1-a5cc-14d7abe5253b.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 645380,
+     "pid": 745533
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "M1S-072": {
+   "id": "M1S-072",
+   "set": "M1S",
+   "localId": "072",
+   "no": "072/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Shedinja",
+   "name": {
+    "jp": "ヌケニン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/1b6af164-fe28-491e-aa89-c8a8e05418a4.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664116,
+     "pid": 767178
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-144",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Shedinja",
+    "no": "144/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/144/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-073": {
+   "id": "M1S-073",
+   "set": "M1S",
+   "localId": "073",
+   "no": "073/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Houndstone",
+   "name": {
+    "jp": "ハカドッグ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/4ef232d2-bf21-4a2b-bf15-c6933e2483d0.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664117,
+     "pid": 767179
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-145",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Houndstone",
+    "no": "145/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/145/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-074": {
+   "id": "M1S-074",
+   "set": "M1S",
+   "localId": "074",
+   "no": "074/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Delibird",
+   "name": {
+    "jp": "デリバード",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/3865c97f-0b68-4474-940b-f72903662b61.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 661161,
+     "pid": 763835
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-152",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Delibird",
+    "no": "152/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/152/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-075": {
+   "id": "M1S-075",
+   "set": "M1S",
+   "localId": "075",
+   "no": "075/063",
+   "release": "2025-08-01",
+   "rarity": "AR",
+   "en_name": "Stufful",
+   "name": {
+    "jp": "ヌイコグマ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/f3181d8d-386c-4e19-a421-2aeef603b407.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664118,
+     "pid": 767180
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-154",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Stufful",
+    "no": "154/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/154/low.webp",
+    "verified": false
+   }
+  },
+  "M1S-076": {
+   "id": "M1S-076",
+   "set": "M1S",
+   "localId": "076",
+   "no": "076/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "MEGA Abomasnow ex",
+   "name": {
+    "jp": "メガユキノオーex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/2d6d3972-924e-4161-af8c-c1c56c98ab2c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664119,
+     "pid": 767181
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-157",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Abomasnow ex",
+    "no": "157/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/157/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-077": {
+   "id": "M1S-077",
+   "set": "M1S",
+   "localId": "077",
+   "no": "077/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "MEGA Manectric ex",
+   "name": {
+    "jp": "メガライボルトex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/f658309a-03a4-48a0-b097-dc95a8b47d53.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664089,
+     "pid": 767139
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-158",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Manectric ex",
+    "no": "158/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/158/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-078": {
+   "id": "M1S-078",
+   "set": "M1S",
+   "localId": "078",
+   "no": "078/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "MEGA Gardevoir ex",
+   "name": {
+    "jp": "メガサーナイトex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/5d27feef-f1d6-4280-a235-c846d0078172.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664090,
+     "pid": 767140
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-159",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Gardevoir ex",
+    "no": "159/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/159/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-079": {
+   "id": "M1S-079",
+   "set": "M1S",
+   "localId": "079",
+   "no": "079/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "MEGA Latias ex",
+   "name": {
+    "jp": "メガラティアスex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/3938b797-5837-43e4-86ae-cf5ff8168878.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664120,
+     "pid": 767182
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-163",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Latias ex",
+    "no": "163/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/163/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-080": {
+   "id": "M1S-080",
+   "set": "M1S",
+   "localId": "080",
+   "no": "080/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "MEGA Kangaskhan ex",
+   "name": {
+    "jp": "メガガルーラex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/afb75826-94d6-4036-a389-9f096b0c9554.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664096,
+     "pid": 767156
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-164",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Kangaskhan ex",
+    "no": "164/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/164/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-081": {
+   "id": "M1S-081",
+   "set": "M1S",
+   "localId": "081",
+   "no": "081/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "Buddy-Buddy Poffin",
+   "name": {
+    "jp": "なかよしポフィン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e360a6ea-a347-45df-9ccc-57c744a2add4.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664121,
+     "pid": 767183
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-167",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Buddy-Buddy Poffin",
+    "no": "167/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/167/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-082": {
+   "id": "M1S-082",
+   "set": "M1S",
+   "localId": "082",
+   "no": "082/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "Rare Candy",
+   "name": {
+    "jp": "ふしぎなアメ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/50d246f8-2289-4718-be24-bf07211b6e65.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 628175,
+     "pid": 726142
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-175",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Rare Candy",
+    "no": "175/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/175/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-083": {
+   "id": "M1S-083",
+   "set": "M1S",
+   "localId": "083",
+   "no": "083/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "Mega Signal",
+   "name": {
+    "jp": "メガシグナル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/3690d37e-8488-432c-b060-b306ae9b7c4f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664091,
+     "pid": 767141
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-171",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Mega Signal",
+    "no": "171/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/171/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-084": {
+   "id": "M1S-084",
+   "set": "M1S",
+   "localId": "084",
+   "no": "084/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "Acerola's Mischief",
+   "name": {
+    "jp": "アセロラのいたずら",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/0d9ecf97-e80b-4f27-8447-b9ee8a2a7a49.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664122,
+     "pid": 767184
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-165",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Acerola's Mischief",
+    "no": "165/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/165/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-085": {
+   "id": "M1S-085",
+   "set": "M1S",
+   "localId": "085",
+   "no": "085/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "Wally's Compassion",
+   "name": {
+    "jp": "ミツルの思いやり",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/95a59ce8-8db5-48cb-9e6f-8be64d29e6d1.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664123,
+     "pid": 767185
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-176",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Wally's Compassion",
+    "no": "176/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/176/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-086": {
+   "id": "M1S-086",
+   "set": "M1S",
+   "localId": "086",
+   "no": "086/063",
+   "release": "2025-08-01",
+   "rarity": "SR",
+   "en_name": "Mystery Garden",
+   "name": {
+    "jp": "ミステリーガーデン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/c690c11f-76b7-4595-ac10-b08bef1aa18a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 663640,
+     "pid": 766628
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-172",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Mystery Garden",
+    "no": "172/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/172/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-087": {
+   "id": "M1S-087",
+   "set": "M1S",
+   "localId": "087",
+   "no": "087/063",
+   "release": "2025-08-01",
+   "rarity": "SAR",
+   "en_name": "MEGA Gardevoir ex",
+   "name": {
+    "jp": "メガサーナイトex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/325608b9-0780-43c3-8604-13825df2dc41.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 657365,
+     "pid": 759408
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-178",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Gardevoir ex",
+    "no": "178/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/178/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-088": {
+   "id": "M1S-088",
+   "set": "M1S",
+   "localId": "088",
+   "no": "088/063",
+   "release": "2025-08-01",
+   "rarity": "SAR",
+   "en_name": "MEGA Latias ex",
+   "name": {
+    "jp": "メガラティアスex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/3bf8cba0-5602-46ee-af04-0d7619638012.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664092,
+     "pid": 767142
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-181",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Latias ex",
+    "no": "181/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/181/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-089": {
+   "id": "M1S-089",
+   "set": "M1S",
+   "localId": "089",
+   "no": "089/063",
+   "release": "2025-08-01",
+   "rarity": "SAR",
+   "en_name": "MEGA Kangaskhan ex",
+   "name": {
+    "jp": "メガガルーラex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ec78777e-de3c-4b42-8a08-b2fabcbdb051.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 657366,
+     "pid": 759409
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-182",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Kangaskhan ex",
+    "no": "182/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/182/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-090": {
+   "id": "M1S-090",
+   "set": "M1S",
+   "localId": "090",
+   "no": "090/063",
+   "release": "2025-08-01",
+   "rarity": "SAR",
+   "en_name": "Acerola's Mischief",
+   "name": {
+    "jp": "アセロラのいたずら",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e403d226-09bf-4e88-8a54-36c4f5dde61f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 663641,
+     "pid": 766629
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-183",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Acerola's Mischief",
+    "no": "183/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/183/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-091": {
+   "id": "M1S-091",
+   "set": "M1S",
+   "localId": "091",
+   "no": "091/063",
+   "release": "2025-08-01",
+   "rarity": "SAR",
+   "en_name": "Wally's Compassion",
+   "name": {
+    "jp": "ミツルの思いやり",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/0ec61acc-ba0e-4605-a589-268f0a62edfa.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 664124,
+     "pid": 767186
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-186",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "Wally's Compassion",
+    "no": "186/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/186/low.webp",
+    "verified": true
+   }
+  },
+  "M1S-092": {
+   "id": "M1S-092",
+   "set": "M1S",
+   "localId": "092",
+   "no": "092/063",
+   "release": "2025-08-01",
+   "rarity": "MUR",
+   "en_name": "MEGA Gardevoir ex",
+   "name": {
+    "jp": "メガサーナイトex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/675e5223-2c4b-402b-ae0b-124ebb7f2c77.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 663661,
+     "pid": 766658
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "me01-187",
+    "set": "me01",
+    "setName": "Mega Evolution",
+    "name": "MEGA Gardevoir ex",
+    "no": "187/132",
+    "image": "https://assets.tcgdex.net/en/me/me01/187/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-079": {
+   "id": "SV1V-079",
+   "set": "SV1V",
+   "localId": "079",
+   "no": "079/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Tarountula",
+   "name": {
+    "jp": "タマンチュラ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/079/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110787,
+     "pid": 186969
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-199",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Tarountula",
+    "no": "199/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/199/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-080": {
+   "id": "SV1V-080",
+   "set": "SV1V",
+   "localId": "080",
+   "no": "080/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Toedscool",
+   "name": {
+    "jp": "ノノクラゲ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/080/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110921,
+     "pid": 187094
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-201",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Toedscool",
+    "no": "201/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/201/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-081": {
+   "id": "SV1V-081",
+   "set": "SV1V",
+   "localId": "081",
+   "no": "081/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Scovillain",
+   "name": {
+    "jp": "スコヴィラン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/081/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110922,
+     "pid": 187097
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-202",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Scovillain",
+    "no": "202/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/202/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-082": {
+   "id": "SV1V-082",
+   "set": "SV1V",
+   "localId": "082",
+   "no": "082/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Slowpoke",
+   "name": {
+    "jp": "ヤドン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/082/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 109861,
+     "pid": 186034
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-204",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Slowpoke",
+    "no": "204/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/204/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-083": {
+   "id": "SV1V-083",
+   "set": "SV1V",
+   "localId": "083",
+   "no": "083/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Clauncher",
+   "name": {
+    "jp": "ウデッポウ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/083/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110920,
+     "pid": 187091
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-205",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Clauncher",
+    "no": "205/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/205/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-084": {
+   "id": "SV1V-084",
+   "set": "SV1V",
+   "localId": "084",
+   "no": "084/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Pachirisu",
+   "name": {
+    "jp": "パチリス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/084/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 109862,
+     "pid": 186031
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-208",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Pachirisu",
+    "no": "208/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/208/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-085": {
+   "id": "SV1V-085",
+   "set": "SV1V",
+   "localId": "085",
+   "no": "085/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Pawmot",
+   "name": {
+    "jp": "パーモット",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/085/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110919,
+     "pid": 187092
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-209",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Pawmot",
+    "no": "209/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/209/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-086": {
+   "id": "SV1V-086",
+   "set": "SV1V",
+   "localId": "086",
+   "no": "086/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Drowzee",
+   "name": {
+    "jp": "スリープ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/086/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110918,
+     "pid": 187088
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-210",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Drowzee",
+    "no": "210/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/210/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-087": {
+   "id": "SV1V-087",
+   "set": "SV1V",
+   "localId": "087",
+   "no": "087/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Greavard",
+   "name": {
+    "jp": "ボチ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/087/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 109863,
+     "pid": 186027
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-214",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Greavard",
+    "no": "214/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/214/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-088": {
+   "id": "SV1V-088",
+   "set": "SV1V",
+   "localId": "088",
+   "no": "088/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Mabosstiff",
+   "name": {
+    "jp": "マフィティフ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/088/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110917,
+     "pid": 187087
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-218",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Mabosstiff",
+    "no": "218/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/218/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-089": {
+   "id": "SV1V-089",
+   "set": "SV1V",
+   "localId": "089",
+   "no": "089/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Bombirdier",
+   "name": {
+    "jp": "オトシドリ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/089/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110916,
+     "pid": 187089
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-219",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Bombirdier",
+    "no": "219/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/219/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-090": {
+   "id": "SV1V-090",
+   "set": "SV1V",
+   "localId": "090",
+   "no": "090/078",
+   "release": "2023-01-20",
+   "rarity": "AR",
+   "en_name": "Skwovet",
+   "name": {
+    "jp": "ホシガリス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/090/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110915,
+     "pid": 187086
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-222",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Skwovet",
+    "no": "222/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/222/low.webp",
+    "verified": false
+   }
+  },
+  "SV1V-091": {
+   "id": "SV1V-091",
+   "set": "SV1V",
+   "localId": "091",
+   "no": "091/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Spidops ex",
+   "name": {
+    "jp": "ワナイダーex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/091/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110930,
+     "pid": 187101
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-223",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Spidops ex",
+    "no": "223/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/223/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-092": {
+   "id": "SV1V-092",
+   "set": "SV1V",
+   "localId": "092",
+   "no": "092/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Arcanine ex",
+   "name": {
+    "jp": "ウインディex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/092/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110914,
+     "pid": 187079
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-224",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Arcanine ex",
+    "no": "224/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/224/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-093": {
+   "id": "SV1V-093",
+   "set": "SV1V",
+   "localId": "093",
+   "no": "093/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Magnezone ex",
+   "name": {
+    "jp": "ジバコイルex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/093/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110913,
+     "pid": 187078
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-226",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Magnezone ex",
+    "no": "226/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/226/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-094": {
+   "id": "SV1V-094",
+   "set": "SV1V",
+   "localId": "094",
+   "no": "094/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Miraidon ex",
+   "name": {
+    "jp": "ミライドンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/094/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110931,
+     "pid": 187102
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-227",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Miraidon ex",
+    "no": "227/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/227/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-095": {
+   "id": "SV1V-095",
+   "set": "SV1V",
+   "localId": "095",
+   "no": "095/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Banette ex",
+   "name": {
+    "jp": "ジュペッタex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/095/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110932,
+     "pid": 187103
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-229",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Banette ex",
+    "no": "229/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/229/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-096": {
+   "id": "SV1V-096",
+   "set": "SV1V",
+   "localId": "096",
+   "no": "096/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Iron Treads ex",
+   "name": {
+    "jp": "テツノワダチex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/096/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110911,
+     "pid": 187081
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-233",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Iron Treads ex",
+    "no": "233/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/233/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-097": {
+   "id": "SV1V-097",
+   "set": "SV1V",
+   "localId": "097",
+   "no": "097/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Katy",
+   "name": {
+    "jp": "カエデ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/097/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110933,
+     "pid": 187105
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-237",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Katy",
+    "no": "237/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/237/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-098": {
+   "id": "SV1V-098",
+   "set": "SV1V",
+   "localId": "098",
+   "no": "098/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Professor's Research (Professor Turo)",
+   "name": {
+    "jp": "博士の研究（フトゥー博士）",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/098/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110934,
+     "pid": 187104
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV1V-099": {
+   "id": "SV1V-099",
+   "set": "SV1V",
+   "localId": "099",
+   "no": "099/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Arven",
+   "name": {
+    "jp": "ペパー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/099/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110912,
+     "pid": 187080
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-235",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Arven",
+    "no": "235/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/235/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-100": {
+   "id": "SV1V-100",
+   "set": "SV1V",
+   "localId": "100",
+   "no": "100/078",
+   "release": "2023-01-20",
+   "rarity": "SR",
+   "en_name": "Miriam",
+   "name": {
+    "jp": "ミモザ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/100/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110910,
+     "pid": 187084
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-238",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Miriam",
+    "no": "238/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/238/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-101": {
+   "id": "SV1V-101",
+   "set": "SV1V",
+   "localId": "101",
+   "no": "101/078",
+   "release": "2023-01-20",
+   "rarity": "SAR",
+   "en_name": "Spidops ex",
+   "name": {
+    "jp": "ワナイダーex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/101/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110786,
+     "pid": 186954
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-243",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Spidops ex",
+    "no": "243/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/243/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-102": {
+   "id": "SV1V-102",
+   "set": "SV1V",
+   "localId": "102",
+   "no": "102/078",
+   "release": "2023-01-20",
+   "rarity": "SAR",
+   "en_name": "Miraidon ex",
+   "name": {
+    "jp": "ミライドンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/102/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110935,
+     "pid": 187107
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-244",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Miraidon ex",
+    "no": "244/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/244/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-103": {
+   "id": "SV1V-103",
+   "set": "SV1V",
+   "localId": "103",
+   "no": "103/078",
+   "release": "2023-01-20",
+   "rarity": "SAR",
+   "en_name": "Iron Treads ex",
+   "name": {
+    "jp": "テツノワダチex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/103/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110936,
+     "pid": 187106
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-248",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Iron Treads ex",
+    "no": "248/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/248/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-104": {
+   "id": "SV1V-104",
+   "set": "SV1V",
+   "localId": "104",
+   "no": "104/078",
+   "release": "2023-01-20",
+   "rarity": "SAR",
+   "en_name": "Arven",
+   "name": {
+    "jp": "ペパー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/104/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110937,
+     "pid": 187116
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-249",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Arven",
+    "no": "249/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/249/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-105": {
+   "id": "SV1V-105",
+   "set": "SV1V",
+   "localId": "105",
+   "no": "105/078",
+   "release": "2023-01-20",
+   "rarity": "SAR",
+   "en_name": "Miriam",
+   "name": {
+    "jp": "ミモザ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/105/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110938,
+     "pid": 187108
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-251",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Miriam",
+    "no": "251/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/251/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-106": {
+   "id": "SV1V-106",
+   "set": "SV1V",
+   "localId": "106",
+   "no": "106/078",
+   "release": "2023-01-20",
+   "rarity": "UR",
+   "en_name": "Miraidon ex",
+   "name": {
+    "jp": "ミライドンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/106/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110939,
+     "pid": 187109
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-253",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Miraidon ex",
+    "no": "253/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/253/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-107": {
+   "id": "SV1V-107",
+   "set": "SV1V",
+   "localId": "107",
+   "no": "107/078",
+   "release": "2023-01-20",
+   "rarity": "UR",
+   "en_name": "Rare Candy",
+   "name": {
+    "jp": "ふしぎなアメ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/107/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110940,
+     "pid": 187110
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-256",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Rare Candy",
+    "no": "256/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/256/low.webp",
+    "verified": true
+   }
+  },
+  "SV1V-108": {
+   "id": "SV1V-108",
+   "set": "SV1V",
+   "localId": "108",
+   "no": "108/078",
+   "release": "2023-01-20",
+   "rarity": "UR",
+   "en_name": "Basic Lightning Energy",
+   "name": {
+    "jp": "基本雷エネルギー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV1V/108/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 110941,
+     "pid": 187113
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv01-257",
+    "set": "sv01",
+    "setName": "Scarlet & Violet",
+    "name": "Basic Lightning Energy",
+    "no": "257/198",
+    "image": "https://assets.tcgdex.net/en/sv/sv01/257/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-072": {
+   "id": "SV2P-072",
+   "set": "SV2P",
+   "localId": "072",
+   "no": "072/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Bramblin",
+   "name": {
+    "jp": "アノクサ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/072/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120822,
+     "pid": 196989
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-198",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Bramblin",
+    "no": "198/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/198/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-073": {
+   "id": "SV2P-073",
+   "set": "SV2P",
+   "localId": "073",
+   "no": "073/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Marill",
+   "name": {
+    "jp": "マリル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/073/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120823,
+     "pid": 196991
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-204",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Marill",
+    "no": "204/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/204/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-074": {
+   "id": "SV2P-074",
+   "set": "SV2P",
+   "localId": "074",
+   "no": "074/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Eiscue",
+   "name": {
+    "jp": "コオリッポ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/074/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120824,
+     "pid": 196995
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-205",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Eiscue",
+    "no": "205/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/205/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-075": {
+   "id": "SV2P-075",
+   "set": "SV2P",
+   "localId": "075",
+   "no": "075/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Frigibax",
+   "name": {
+    "jp": "セビエ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/075/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120825,
+     "pid": 196992
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV2P-076": {
+   "id": "SV2P-076",
+   "set": "SV2P",
+   "localId": "076",
+   "no": "076/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Arctibax",
+   "name": {
+    "jp": "セゴール",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/076/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120826,
+     "pid": 196994
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV2P-077": {
+   "id": "SV2P-077",
+   "set": "SV2P",
+   "localId": "077",
+   "no": "077/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Baxcalibur",
+   "name": {
+    "jp": "セグレイブ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/077/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120827,
+     "pid": 196993
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV2P-078": {
+   "id": "SV2P-078",
+   "set": "SV2P",
+   "localId": "078",
+   "no": "078/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Gothorita",
+   "name": {
+    "jp": "ゴチミル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/078/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120828,
+     "pid": 196996
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-213",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Gothorita",
+    "no": "213/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/213/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-079": {
+   "id": "SV2P-079",
+   "set": "SV2P",
+   "localId": "079",
+   "no": "079/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Rabsca",
+   "name": {
+    "jp": "ベラカス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/079/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 117187,
+     "pid": 193356
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV2P-080": {
+   "id": "SV2P-080",
+   "set": "SV2P",
+   "localId": "080",
+   "no": "080/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Sudowoodo",
+   "name": {
+    "jp": "ウソッキー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/080/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120829,
+     "pid": 196998
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-219",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Sudowoodo",
+    "no": "219/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/219/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-081": {
+   "id": "SV2P-081",
+   "set": "SV2P",
+   "localId": "081",
+   "no": "081/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Orthworm",
+   "name": {
+    "jp": "ミミズズ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/081/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120830,
+     "pid": 196997
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-224",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Orthworm",
+    "no": "224/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/224/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-082": {
+   "id": "SV2P-082",
+   "set": "SV2P",
+   "localId": "082",
+   "no": "082/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Rookidee",
+   "name": {
+    "jp": "ココガラ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/082/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120831,
+     "pid": 197000
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-225",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Rookidee",
+    "no": "225/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/225/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-083": {
+   "id": "SV2P-083",
+   "set": "SV2P",
+   "localId": "083",
+   "no": "083/071",
+   "release": "2023-04-14",
+   "rarity": "AR",
+   "en_name": "Dudunsparce",
+   "name": {
+    "jp": "ノココッチ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/083/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 117188,
+     "pid": 193355
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-229",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Dudunsparce",
+    "no": "229/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/229/low.webp",
+    "verified": false
+   }
+  },
+  "SV2P-084": {
+   "id": "SV2P-084",
+   "set": "SV2P",
+   "localId": "084",
+   "no": "084/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Wo-Chien ex",
+   "name": {
+    "jp": "チオンジェンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/084/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120832,
+     "pid": 196999
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-232",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Wo-Chien ex",
+    "no": "232/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/232/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-085": {
+   "id": "SV2P-085",
+   "set": "SV2P",
+   "localId": "085",
+   "no": "085/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Chien-Pao ex",
+   "name": {
+    "jp": "パオジアンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/085/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120833,
+     "pid": 197002
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-236",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Chien-Pao ex",
+    "no": "236/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/236/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-086": {
+   "id": "SV2P-086",
+   "set": "SV2P",
+   "localId": "086",
+   "no": "086/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Slowking ex",
+   "name": {
+    "jp": "ヤドキングex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/086/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120834,
+     "pid": 197001
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-238",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Slowking ex",
+    "no": "238/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/238/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-087": {
+   "id": "SV2P-087",
+   "set": "SV2P",
+   "localId": "087",
+   "no": "087/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Annihilape ex",
+   "name": {
+    "jp": "コノヨザルex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/087/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120835,
+     "pid": 197006
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-242",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Annihilape ex",
+    "no": "242/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/242/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-088": {
+   "id": "SV2P-088",
+   "set": "SV2P",
+   "localId": "088",
+   "no": "088/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Copperajah ex",
+   "name": {
+    "jp": "ダイオウドウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/088/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120836,
+     "pid": 197003
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-245",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Copperajah ex",
+    "no": "245/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/245/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-089": {
+   "id": "SV2P-089",
+   "set": "SV2P",
+   "localId": "089",
+   "no": "089/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Squawkabilly ex",
+   "name": {
+    "jp": "イキリンコex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/089/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120837,
+     "pid": 197004
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-247",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Squawkabilly ex",
+    "no": "247/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/247/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-090": {
+   "id": "SV2P-090",
+   "set": "SV2P",
+   "localId": "090",
+   "no": "090/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Grusha",
+   "name": {
+    "jp": "グルーシャ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/090/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120838,
+     "pid": 197005
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-253",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Grusha",
+    "no": "253/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/253/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-091": {
+   "id": "SV2P-091",
+   "set": "SV2P",
+   "localId": "091",
+   "no": "091/071",
+   "release": "2023-04-14",
+   "rarity": "SR",
+   "en_name": "Giacomo",
+   "name": {
+    "jp": "ピーニャ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/091/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120839,
+     "pid": 197008
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-252",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Giacomo",
+    "no": "252/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/252/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-092": {
+   "id": "SV2P-092",
+   "set": "SV2P",
+   "localId": "092",
+   "no": "092/071",
+   "release": "2023-04-14",
+   "rarity": "SAR",
+   "en_name": "Wo-Chien ex",
+   "name": {
+    "jp": "チオンジェンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/092/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 118633,
+     "pid": 194804
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-257",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Wo-Chien ex",
+    "no": "257/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/257/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-093": {
+   "id": "SV2P-093",
+   "set": "SV2P",
+   "localId": "093",
+   "no": "093/071",
+   "release": "2023-04-14",
+   "rarity": "SAR",
+   "en_name": "Chien-Pao ex",
+   "name": {
+    "jp": "パオジアンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/093/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 118634,
+     "pid": 194802
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-261",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Chien-Pao ex",
+    "no": "261/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/261/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-094": {
+   "id": "SV2P-094",
+   "set": "SV2P",
+   "localId": "094",
+   "no": "094/071",
+   "release": "2023-04-14",
+   "rarity": "SAR",
+   "en_name": "Squawkabilly ex",
+   "name": {
+    "jp": "イキリンコex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/094/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120840,
+     "pid": 197007
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-264",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Squawkabilly ex",
+    "no": "264/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/264/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-095": {
+   "id": "SV2P-095",
+   "set": "SV2P",
+   "localId": "095",
+   "no": "095/071",
+   "release": "2023-04-14",
+   "rarity": "SAR",
+   "en_name": "Grusha",
+   "name": {
+    "jp": "グルーシャ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/095/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120841,
+     "pid": 197009
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-268",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Grusha",
+    "no": "268/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/268/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-096": {
+   "id": "SV2P-096",
+   "set": "SV2P",
+   "localId": "096",
+   "no": "096/071",
+   "release": "2023-04-14",
+   "rarity": "SAR",
+   "en_name": "Giacomo",
+   "name": {
+    "jp": "ピーニャ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/096/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120842,
+     "pid": 197010
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-267",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Giacomo",
+    "no": "267/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/267/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-097": {
+   "id": "SV2P-097",
+   "set": "SV2P",
+   "localId": "097",
+   "no": "097/071",
+   "release": "2023-04-14",
+   "rarity": "UR",
+   "en_name": "Chien-Pao ex",
+   "name": {
+    "jp": "パオジアンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/097/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120843,
+     "pid": 197011
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-274",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Chien-Pao ex",
+    "no": "274/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/274/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-098": {
+   "id": "SV2P-098",
+   "set": "SV2P",
+   "localId": "098",
+   "no": "098/071",
+   "release": "2023-04-14",
+   "rarity": "UR",
+   "en_name": "Super Rod",
+   "name": {
+    "jp": "すごいつりざお",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/098/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120844,
+     "pid": 197013
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-276",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Super Rod",
+    "no": "276/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/276/low.webp",
+    "verified": true
+   }
+  },
+  "SV2P-099": {
+   "id": "SV2P-099",
+   "set": "SV2P",
+   "localId": "099",
+   "no": "099/071",
+   "release": "2023-04-14",
+   "rarity": "UR",
+   "en_name": "Basic Water Energy",
+   "name": {
+    "jp": "基本水エネルギー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV2P/099/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 120845,
+     "pid": 197012
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv02-279",
+    "set": "sv02",
+    "setName": "Paldea Evolved",
+    "name": "Basic Water Energy",
+    "no": "279/193",
+    "image": "https://assets.tcgdex.net/en/sv/sv02/279/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-103": {
+   "id": "SV7-103",
+   "set": "SV7",
+   "localId": "103",
+   "no": "103/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Ledian",
+   "name": {
+    "jp": "レディアン",
+    "tw": "安瓢蟲"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/103/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/103/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 318876,
+     "pid": 395035
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-144",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Ledian",
+    "no": "144/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/144/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-104": {
+   "id": "SV7-104",
+   "set": "SV7",
+   "localId": "104",
+   "no": "104/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Lileep",
+   "name": {
+    "jp": "リリーラ",
+    "tw": "觸手百合"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/104/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/104/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 318877,
+     "pid": 395033
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-145",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Lileep",
+    "no": "145/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/145/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-105": {
+   "id": "SV7-105",
+   "set": "SV7",
+   "localId": "105",
+   "no": "105/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Turtonator",
+   "name": {
+    "jp": "バクガメス",
+    "tw": "爆焰龜獸"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/105/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/105/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326009,
+     "pid": 402175
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-146",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Turtonator",
+    "no": "146/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/146/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-106": {
+   "id": "SV7-106",
+   "set": "SV7",
+   "localId": "106",
+   "no": "106/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Raboot",
+   "name": {
+    "jp": "ラビフット",
+    "tw": "騰蹴小將"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/106/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/106/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 318878,
+     "pid": 395037
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-147",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Raboot",
+    "no": "147/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/147/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-107": {
+   "id": "SV7-107",
+   "set": "SV7",
+   "localId": "107",
+   "no": "107/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Crabominable",
+   "name": {
+    "jp": "ケケンカニ",
+    "tw": "好勝毛蟹"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/107/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/107/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 318879,
+     "pid": 395036
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-149",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Crabominable",
+    "no": "149/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/149/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-108": {
+   "id": "SV7-108",
+   "set": "SV7",
+   "localId": "108",
+   "no": "108/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Joltik",
+   "name": {
+    "jp": "バチュル",
+    "tw": "電電蟲"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/108/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/108/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 307290,
+     "pid": 383446
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-150",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Joltik",
+    "no": "150/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/150/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-109": {
+   "id": "SV7-109",
+   "set": "SV7",
+   "localId": "109",
+   "no": "109/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Zeraora",
+   "name": {
+    "jp": "ゼラオラ",
+    "tw": "捷拉奧拉"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/109/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/109/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 318880,
+     "pid": 395041
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-151",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Zeraora",
+    "no": "151/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/151/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-110": {
+   "id": "SV7-110",
+   "set": "SV7",
+   "localId": "110",
+   "no": "110/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Milcery",
+   "name": {
+    "jp": "マホミル",
+    "tw": "小仙奶"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/110/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/110/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 320345,
+     "pid": 396505
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-152",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Milcery",
+    "no": "152/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/152/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-111": {
+   "id": "SV7-111",
+   "set": "SV7",
+   "localId": "111",
+   "no": "111/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Meditite",
+   "name": {
+    "jp": "アサナン",
+    "tw": "瑪沙那"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/111/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/111/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 325988,
+     "pid": 402142
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-153",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Meditite",
+    "no": "153/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/153/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-112": {
+   "id": "SV7-112",
+   "set": "SV7",
+   "localId": "112",
+   "no": "112/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Gulpin",
+   "name": {
+    "jp": "ゴクリン",
+    "tw": "溶食獸"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/112/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/112/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 320346,
+     "pid": 396509
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-154",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Gulpin",
+    "no": "154/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/154/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-113": {
+   "id": "SV7-113",
+   "set": "SV7",
+   "localId": "113",
+   "no": "113/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Archaludon",
+   "name": {
+    "jp": "ブリジュラス",
+    "tw": "鋁鋼橋龍"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/113/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/113/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 325684,
+     "pid": 401840
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-155",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Archaludon",
+    "no": "155/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/155/low.webp",
+    "verified": false
+   }
+  },
+  "SV7-114": {
+   "id": "SV7-114",
+   "set": "SV7",
+   "localId": "114",
+   "no": "114/102",
+   "release": "2024-07-19",
+   "rarity": "AR",
+   "en_name": "Noctowl",
+   "name": {
+    "jp": "ヨルノズク",
+    "tw": "貓頭夜鷹"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/114/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/114/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 307291,
+     "pid": 383447
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV7-115": {
+   "id": "SV7-115",
+   "set": "SV7",
+   "localId": "115",
+   "no": "115/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Hydrapple ex",
+   "name": {
+    "jp": "カミツオロチex",
+    "tw": "蜜集大蛇ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/115/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/115/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326010,
+     "pid": 402167
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-156",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Hydrapple ex",
+    "no": "156/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/156/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-116": {
+   "id": "SV7-116",
+   "set": "SV7",
+   "localId": "116",
+   "no": "116/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Cinderace ex",
+   "name": {
+    "jp": "エースバーンex",
+    "tw": "閃焰王牌ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/116/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/116/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326011,
+     "pid": 402166
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-157",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Cinderace ex",
+    "no": "157/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/157/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-117": {
+   "id": "SV7-117",
+   "set": "SV7",
+   "localId": "117",
+   "no": "117/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Lapras ex",
+   "name": {
+    "jp": "ラプラスex",
+    "tw": "拉普拉斯ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/117/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/117/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 325074,
+     "pid": 401233
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-158",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Lapras ex",
+    "no": "158/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/158/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-118": {
+   "id": "SV7-118",
+   "set": "SV7",
+   "localId": "118",
+   "no": "118/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Galvantula ex",
+   "name": {
+    "jp": "デンチュラex",
+    "tw": "電蜘蛛ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/118/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/118/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326012,
+     "pid": 402180
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-159",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Galvantula ex",
+    "no": "159/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/159/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-119": {
+   "id": "SV7-119",
+   "set": "SV7",
+   "localId": "119",
+   "no": "119/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Dachsbun ex",
+   "name": {
+    "jp": "バウッツェルex",
+    "tw": "麻花犬ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/119/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/119/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326013,
+     "pid": 402168
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-160",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Dachsbun ex",
+    "no": "160/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/160/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-120": {
+   "id": "SV7-120",
+   "set": "SV7",
+   "localId": "120",
+   "no": "120/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Medicham ex",
+   "name": {
+    "jp": "チャーレムex",
+    "tw": "恰雷姆ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/120/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/120/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326014,
+     "pid": 402169
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-161",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Medicham ex",
+    "no": "161/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/161/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-121": {
+   "id": "SV7-121",
+   "set": "SV7",
+   "localId": "121",
+   "no": "121/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Orthworm ex",
+   "name": {
+    "jp": "ミミズズex",
+    "tw": "拖拖蚓ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/121/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/121/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 325075,
+     "pid": 401231
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-162",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Orthworm ex",
+    "no": "162/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/162/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-122": {
+   "id": "SV7-122",
+   "set": "SV7",
+   "localId": "122",
+   "no": "122/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Terapagos ex",
+   "name": {
+    "jp": "テラパゴスex",
+    "tw": "太樂巴戈斯ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/122/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/122/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326015,
+     "pid": 402170
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV7-123": {
+   "id": "SV7-123",
+   "set": "SV7",
+   "localId": "123",
+   "no": "123/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Crispin",
+   "name": {
+    "jp": "アカマツ",
+    "tw": "赤松"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/123/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/123/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 320347,
+     "pid": 396520
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-164",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Crispin",
+    "no": "164/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/164/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-124": {
+   "id": "SV7-124",
+   "set": "SV7",
+   "localId": "124",
+   "no": "124/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Lacey",
+   "name": {
+    "jp": "タロ",
+    "tw": "紫竽"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/124/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/124/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 320348,
+     "pid": 396504
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-166",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Lacey",
+    "no": "166/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/166/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-125": {
+   "id": "SV7-125",
+   "set": "SV7",
+   "localId": "125",
+   "no": "125/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Kofu",
+   "name": {
+    "jp": "ハイダイ",
+    "tw": "海岱"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/125/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/125/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 326016,
+     "pid": 402185
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-165",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Kofu",
+    "no": "165/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/165/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-126": {
+   "id": "SV7-126",
+   "set": "SV7",
+   "localId": "126",
+   "no": "126/102",
+   "release": "2024-07-19",
+   "rarity": "SR",
+   "en_name": "Briar",
+   "name": {
+    "jp": "ブライア",
+    "tw": "白蕾雅"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/126/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/126/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 318881,
+     "pid": 395045
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-163",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Briar",
+    "no": "163/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/163/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-127": {
+   "id": "SV7-127",
+   "set": "SV7",
+   "localId": "127",
+   "no": "127/102",
+   "release": "2024-07-19",
+   "rarity": "SAR",
+   "en_name": "Hydrapple ex",
+   "name": {
+    "jp": "カミツオロチex",
+    "tw": "蜜集大蛇ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/127/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/127/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 307292,
+     "pid": 383445
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-167",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Hydrapple ex",
+    "no": "167/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/167/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-128": {
+   "id": "SV7-128",
+   "set": "SV7",
+   "localId": "128",
+   "no": "128/102",
+   "release": "2024-07-19",
+   "rarity": "SAR",
+   "en_name": "Galvantula ex",
+   "name": {
+    "jp": "デンチュラex",
+    "tw": "電蜘蛛ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/128/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/128/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 325076,
+     "pid": 401232
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-168",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Galvantula ex",
+    "no": "168/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/168/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-129": {
+   "id": "SV7-129",
+   "set": "SV7",
+   "localId": "129",
+   "no": "129/102",
+   "release": "2024-07-19",
+   "rarity": "SAR",
+   "en_name": "Dachsbun ex",
+   "name": {
+    "jp": "バウッツェルex",
+    "tw": "麻花犬ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/129/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/129/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 320349,
+     "pid": 396506
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-169",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Dachsbun ex",
+    "no": "169/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/169/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-130": {
+   "id": "SV7-130",
+   "set": "SV7",
+   "localId": "130",
+   "no": "130/102",
+   "release": "2024-07-19",
+   "rarity": "SAR",
+   "en_name": "Terapagos ex",
+   "name": {
+    "jp": "テラパゴスex",
+    "tw": "太樂巴戈斯ex"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/130/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/130/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 307293,
+     "pid": 383450
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-170",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Terapagos ex",
+    "no": "170/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/170/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-131": {
+   "id": "SV7-131",
+   "set": "SV7",
+   "localId": "131",
+   "no": "131/102",
+   "release": "2024-07-19",
+   "rarity": "SAR",
+   "en_name": "Lacey",
+   "name": {
+    "jp": "タロ",
+    "tw": "紫竽"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/131/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/131/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 323630,
+     "pid": 399788
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-172",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Lacey",
+    "no": "172/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/172/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-132": {
+   "id": "SV7-132",
+   "set": "SV7",
+   "localId": "132",
+   "no": "132/102",
+   "release": "2024-07-19",
+   "rarity": "SAR",
+   "en_name": "Briar",
+   "name": {
+    "jp": "ブライア",
+    "tw": "白蕾雅"
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/132/low.webp",
+    "tw": "https://assets.tcgdex.net/zh-tw/SV/SV7/132/low.webp"
+   },
+   "snk": {
+    "jp": {
+     "aid": 323631,
+     "pid": 399789
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-171",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Briar",
+    "no": "171/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/171/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-133": {
+   "id": "SV7-133",
+   "set": "SV7",
+   "localId": "133",
+   "no": "133/102",
+   "release": "2024-07-19",
+   "rarity": "UR",
+   "en_name": "Terapagos ex",
+   "name": {
+    "jp": "テラパゴスex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/133/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 325077,
+     "pid": 401235
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-173",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Terapagos ex",
+    "no": "173/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/173/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-134": {
+   "id": "SV7-134",
+   "set": "SV7",
+   "localId": "134",
+   "no": "134/102",
+   "release": "2024-07-19",
+   "rarity": "UR",
+   "en_name": "Bravery Charm",
+   "name": {
+    "jp": "勇気のおまもり",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/134/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 326017,
+     "pid": 402177
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-175",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Bravery Charm",
+    "no": "175/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/175/low.webp",
+    "verified": true
+   }
+  },
+  "SV7-135": {
+   "id": "SV7-135",
+   "set": "SV7",
+   "localId": "135",
+   "no": "135/102",
+   "release": "2024-07-19",
+   "rarity": "UR",
+   "en_name": "Area Zero Underdepths",
+   "name": {
+    "jp": "ゼロの大空洞",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV7/135/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 326018,
+     "pid": 402178
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv07-174",
+    "set": "sv07",
+    "setName": "Stellar Crown",
+    "name": "Area Zero Underdepths",
+    "no": "174/142",
+    "image": "https://assets.tcgdex.net/en/sv/sv07/174/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-067": {
+   "id": "SV4K-067",
+   "set": "SV4K",
+   "localId": "067",
+   "no": "067/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Crustle",
+   "name": {
+    "jp": "イワパレス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/067/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152779,
+     "pid": 228940
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-183",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Crustle",
+    "no": "183/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/183/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-068": {
+   "id": "SV4K-068",
+   "set": "SV4K",
+   "localId": "068",
+   "no": "068/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Magby",
+   "name": {
+    "jp": "ブビィ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/068/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 146985,
+     "pid": 223148
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-186",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Magby",
+    "no": "186/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/186/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-069": {
+   "id": "SV4K-069",
+   "set": "SV4K",
+   "localId": "069",
+   "no": "069/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Wimpod",
+   "name": {
+    "jp": "コソクムシ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/069/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 146986,
+     "pid": 223149
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-191",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Wimpod",
+    "no": "191/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/191/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-070": {
+   "id": "SV4K-070",
+   "set": "SV4K",
+   "localId": "070",
+   "no": "070/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Veluza",
+   "name": {
+    "jp": "ミガルーサ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/070/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 146987,
+     "pid": 223144
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV4K-071": {
+   "id": "SV4K-071",
+   "set": "SV4K",
+   "localId": "071",
+   "no": "071/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Scream Tail",
+   "name": {
+    "jp": "サケブシッポ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/071/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 148944,
+     "pid": 225106
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV4K-072": {
+   "id": "SV4K-072",
+   "set": "SV4K",
+   "localId": "072",
+   "no": "072/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Mienshao",
+   "name": {
+    "jp": "コジョンド",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/072/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152780,
+     "pid": 228943
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-200",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Mienshao",
+    "no": "200/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/200/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-073": {
+   "id": "SV4K-073",
+   "set": "SV4K",
+   "localId": "073",
+   "no": "073/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Garganacl",
+   "name": {
+    "jp": "キョジオーン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/073/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 151709,
+     "pid": 227863
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV4K-074": {
+   "id": "SV4K-074",
+   "set": "SV4K",
+   "localId": "074",
+   "no": "074/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Slither Wing",
+   "name": {
+    "jp": "チヲハウハネ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/074/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 148945,
+     "pid": 225110
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-203",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Slither Wing",
+    "no": "203/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/203/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-075": {
+   "id": "SV4K-075",
+   "set": "SV4K",
+   "localId": "075",
+   "no": "075/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Garbodor",
+   "name": {
+    "jp": "ダストダス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/075/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 151710,
+     "pid": 227873
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-204",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Garbodor",
+    "no": "204/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/204/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-076": {
+   "id": "SV4K-076",
+   "set": "SV4K",
+   "localId": "076",
+   "no": "076/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Morpeko",
+   "name": {
+    "jp": "モルペコ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/076/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 148080,
+     "pid": 224245
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-206",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Morpeko",
+    "no": "206/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/206/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-077": {
+   "id": "SV4K-077",
+   "set": "SV4K",
+   "localId": "077",
+   "no": "077/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Brute Bonnet",
+   "name": {
+    "jp": "アラブルタケ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/077/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 138258,
+     "pid": 214423
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-207",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Brute Bonnet",
+    "no": "207/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/207/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-078": {
+   "id": "SV4K-078",
+   "set": "SV4K",
+   "localId": "078",
+   "no": "078/066",
+   "release": "2023-10-27",
+   "rarity": "AR",
+   "en_name": "Loudred",
+   "name": {
+    "jp": "ドゴーム",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/078/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152781,
+     "pid": 228944
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-212",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Loudred",
+    "no": "212/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/212/low.webp",
+    "verified": false
+   }
+  },
+  "SV4K-079": {
+   "id": "SV4K-079",
+   "set": "SV4K",
+   "localId": "079",
+   "no": "079/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Armarouge ex",
+   "name": {
+    "jp": "グレンアルマex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/079/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152782,
+     "pid": 228946
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-218",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Armarouge ex",
+    "no": "218/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/218/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-080": {
+   "id": "SV4K-080",
+   "set": "SV4K",
+   "localId": "080",
+   "no": "080/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Tsareena ex",
+   "name": {
+    "jp": "アマージョex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/080/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 151711,
+     "pid": 227867
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-220",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Tsareena ex",
+    "no": "220/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/220/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-081": {
+   "id": "SV4K-081",
+   "set": "SV4K",
+   "localId": "081",
+   "no": "081/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Golisopod ex",
+   "name": {
+    "jp": "グソクムシャex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/081/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152783,
+     "pid": 228948
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-221",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Golisopod ex",
+    "no": "221/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/221/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-082": {
+   "id": "SV4K-082",
+   "set": "SV4K",
+   "localId": "082",
+   "no": "082/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Cofagrigus ex",
+   "name": {
+    "jp": "デスカーンex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/082/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152784,
+     "pid": 228945
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-224",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Cofagrigus ex",
+    "no": "224/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/224/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-083": {
+   "id": "SV4K-083",
+   "set": "SV4K",
+   "localId": "083",
+   "no": "083/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Sandy Shocks ex",
+   "name": {
+    "jp": "スナノケガワex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/083/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152785,
+     "pid": 228952
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-228",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Sandy Shocks ex",
+    "no": "228/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/228/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-084": {
+   "id": "SV4K-084",
+   "set": "SV4K",
+   "localId": "084",
+   "no": "084/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Roaring Moon ex",
+   "name": {
+    "jp": "トドロクツキex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/084/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 151712,
+     "pid": 227879
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-229",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Roaring Moon ex",
+    "no": "229/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/229/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-085": {
+   "id": "SV4K-085",
+   "set": "SV4K",
+   "localId": "085",
+   "no": "085/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Professor Sada’s Vitality",
+   "name": {
+    "jp": "オーリム博士の気迫",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/085/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 148946,
+     "pid": 225108
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-239",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Professor Sada’s Vitality",
+    "no": "239/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/239/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-086": {
+   "id": "SV4K-086",
+   "set": "SV4K",
+   "localId": "086",
+   "no": "086/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Norman",
+   "name": {
+    "jp": "センリ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/086/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152786,
+     "pid": 228951
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-237",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Norman",
+    "no": "237/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/237/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-087": {
+   "id": "SV4K-087",
+   "set": "SV4K",
+   "localId": "087",
+   "no": "087/066",
+   "release": "2023-10-27",
+   "rarity": "SR",
+   "en_name": "Mela",
+   "name": {
+    "jp": "メロコ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/087/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152787,
+     "pid": 228953
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-236",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Mela",
+    "no": "236/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/236/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-088": {
+   "id": "SV4K-088",
+   "set": "SV4K",
+   "localId": "088",
+   "no": "088/066",
+   "release": "2023-10-27",
+   "rarity": "SAR",
+   "en_name": "Golisopod ex",
+   "name": {
+    "jp": "グソクムシャex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/088/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 146988,
+     "pid": 223151
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-246",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Golisopod ex",
+    "no": "246/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/246/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-089": {
+   "id": "SV4K-089",
+   "set": "SV4K",
+   "localId": "089",
+   "no": "089/066",
+   "release": "2023-10-27",
+   "rarity": "SAR",
+   "en_name": "Sandy Shocks ex",
+   "name": {
+    "jp": "スナノケガワex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/089/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152788,
+     "pid": 228947
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-250",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Sandy Shocks ex",
+    "no": "250/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/250/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-090": {
+   "id": "SV4K-090",
+   "set": "SV4K",
+   "localId": "090",
+   "no": "090/066",
+   "release": "2023-10-27",
+   "rarity": "SAR",
+   "en_name": "Roaring Moon ex",
+   "name": {
+    "jp": "トドロクツキex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/090/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 148947,
+     "pid": 225109
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-251",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Roaring Moon ex",
+    "no": "251/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/251/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-091": {
+   "id": "SV4K-091",
+   "set": "SV4K",
+   "localId": "091",
+   "no": "091/066",
+   "release": "2023-10-27",
+   "rarity": "SAR",
+   "en_name": "Professor Sada’s Vitality",
+   "name": {
+    "jp": "オーリム博士の気迫",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/091/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152789,
+     "pid": 228949
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-256",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Professor Sada’s Vitality",
+    "no": "256/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/256/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-092": {
+   "id": "SV4K-092",
+   "set": "SV4K",
+   "localId": "092",
+   "no": "092/066",
+   "release": "2023-10-27",
+   "rarity": "SAR",
+   "en_name": "Mela",
+   "name": {
+    "jp": "メロコ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/092/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152790,
+     "pid": 228954
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-254",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Mela",
+    "no": "254/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/254/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-093": {
+   "id": "SV4K-093",
+   "set": "SV4K",
+   "localId": "093",
+   "no": "093/066",
+   "release": "2023-10-27",
+   "rarity": "UR",
+   "en_name": "Roaring Moon ex",
+   "name": {
+    "jp": "トドロクツキex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/093/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152791,
+     "pid": 228950
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-262",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Roaring Moon ex",
+    "no": "262/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/262/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-094": {
+   "id": "SV4K-094",
+   "set": "SV4K",
+   "localId": "094",
+   "no": "094/066",
+   "release": "2023-10-27",
+   "rarity": "UR",
+   "en_name": "Luxurious Cape",
+   "name": {
+    "jp": "ゴージャスマント",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/094/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152792,
+     "pid": 228955
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv04-265",
+    "set": "sv04",
+    "setName": "Paradox Rift",
+    "name": "Luxurious Cape",
+    "no": "265/182",
+    "image": "https://assets.tcgdex.net/en/sv/sv04/265/low.webp",
+    "verified": true
+   }
+  },
+  "SV4K-095": {
+   "id": "SV4K-095",
+   "set": "SV4K",
+   "localId": "095",
+   "no": "095/066",
+   "release": "2023-10-27",
+   "rarity": "UR",
+   "en_name": "Basic Darkness Energy",
+   "name": {
+    "jp": "基本悪エネルギー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://assets.tcgdex.net/ja/SV/SV4K/095/low.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 152793,
+     "pid": 228963
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv06.5-098",
+    "set": "sv06.5",
+    "setName": "Shrouded Fable",
+    "name": "Basic Darkness Energy",
+    "no": "098/064",
+    "image": "https://assets.tcgdex.net/en/sv/sv06.5/098/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-107": {
+   "id": "SV8-107",
+   "set": "SV8",
+   "localId": "107",
+   "no": "107/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Vivillon",
+   "name": {
+    "jp": "ビビヨン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/f42847c5-d6b6-440a-8d3e-5f249a293285.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 410059,
+     "pid": 486216
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-193",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Vivillon",
+    "no": "193/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/193/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-108": {
+   "id": "SV8-108",
+   "set": "SV8",
+   "localId": "108",
+   "no": "108/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Larvesta",
+   "name": {
+    "jp": "メラルバ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/86191f29-c460-41a9-a734-4e3c91a2ec2e.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418740,
+     "pid": 494892
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV8-109": {
+   "id": "SV8-109",
+   "set": "SV8",
+   "localId": "109",
+   "no": "109/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Ceruledge",
+   "name": {
+    "jp": "ソウブレイズ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/5ff9fd7d-085b-466b-82db-c7f69e01c178.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 411885,
+     "pid": 488042
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-197",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Ceruledge",
+    "no": "197/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/197/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-110": {
+   "id": "SV8-110",
+   "set": "SV8",
+   "localId": "110",
+   "no": "110/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Feebas",
+   "name": {
+    "jp": "ヒンバス",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/052d600d-3f78-481d-a6c8-4da17f39c75e.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 408338,
+     "pid": 484496
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-198",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Feebas",
+    "no": "198/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/198/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-111": {
+   "id": "SV8-111",
+   "set": "SV8",
+   "localId": "111",
+   "no": "111/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Spheal",
+   "name": {
+    "jp": "タマザラシ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/61a37bf7-3071-4115-a9d0-b8972a4a2bf6.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 413848,
+     "pid": 490005
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-199",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Spheal",
+    "no": "199/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/199/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-112": {
+   "id": "SV8-112",
+   "set": "SV8",
+   "localId": "112",
+   "no": "112/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Magneton",
+   "name": {
+    "jp": "レアコイル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/7573aa5f-8896-48b3-8d68-e09208144c00.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418741,
+     "pid": 494893
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV8-113": {
+   "id": "SV8-113",
+   "set": "SV8",
+   "localId": "113",
+   "no": "113/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Stunfisk",
+   "name": {
+    "jp": "マッギョ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/8645c05e-10e7-4fae-ae29-329324833e75.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418742,
+     "pid": 494921
+    }
+   },
+   "added": "2026-12-04",
+   "en": null
+  },
+  "SV8-114": {
+   "id": "SV8-114",
+   "set": "SV8",
+   "localId": "114",
+   "no": "114/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Mesprit",
+   "name": {
+    "jp": "エムリット",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/eff4aade-8c6b-4171-bd38-60629cc698ae.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 408335,
+     "pid": 484495
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-204",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Mesprit",
+    "no": "204/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/204/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-115": {
+   "id": "SV8-115",
+   "set": "SV8",
+   "localId": "115",
+   "no": "115/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Phanpy",
+   "name": {
+    "jp": "ゴマゾウ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/af6f3954-bff2-4ed8-9d2d-1f94e388eb8a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 414089,
+     "pid": 490248
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-205",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Phanpy",
+    "no": "205/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/205/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-116": {
+   "id": "SV8-116",
+   "set": "SV8",
+   "localId": "116",
+   "no": "116/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "AlolanDugtrio",
+   "name": {
+    "jp": "アローラ ダグトリオ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/6f477bab-9892-490a-a6f0-0afafce17270.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418743,
+     "pid": 494895
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-208",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "AlolanDugtrio",
+    "no": "208/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/208/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-117": {
+   "id": "SV8-117",
+   "set": "SV8",
+   "localId": "117",
+   "no": "117/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Slakoth",
+   "name": {
+    "jp": "ナマケロ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/d1be64e1-9a9d-44e3-b615-790a29bc3540.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418744,
+     "pid": 494898
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-212",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Slakoth",
+    "no": "212/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/212/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-118": {
+   "id": "SV8-118",
+   "set": "SV8",
+   "localId": "118",
+   "no": "118/106",
+   "release": "2024-10-18",
+   "rarity": "AR",
+   "en_name": "Kecleon",
+   "name": {
+    "jp": "カクレオン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/a877ae7e-cfb9-4206-845e-cfca7bfe900e.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 414090,
+     "pid": 490246
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-213",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Kecleon",
+    "no": "213/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/213/low.webp",
+    "verified": false
+   }
+  },
+  "SV8-119": {
+   "id": "SV8-119",
+   "set": "SV8",
+   "localId": "119",
+   "no": "119/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Durant ex",
+   "name": {
+    "jp": "アイアントex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/b1b64075-1c13-4fee-9584-3cf2e4d52412.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418745,
+     "pid": 494899
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-215",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Durant ex",
+    "no": "215/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/215/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-120": {
+   "id": "SV8-120",
+   "set": "SV8",
+   "localId": "120",
+   "no": "120/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Scovillain ex",
+   "name": {
+    "jp": "スコヴィランex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/dc67d6e8-2b38-433f-8119-5209da8c6cf8.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418746,
+     "pid": 494901
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-216",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Scovillain ex",
+    "no": "216/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/216/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-121": {
+   "id": "SV8-121",
+   "set": "SV8",
+   "localId": "121",
+   "no": "121/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Milotic ex",
+   "name": {
+    "jp": "ミロカロスex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/4fcc2132-4634-40f5-8f1f-ee7eaa1989c1.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418747,
+     "pid": 494900
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-217",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Milotic ex",
+    "no": "217/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/217/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-122": {
+   "id": "SV8-122",
+   "set": "SV8",
+   "localId": "122",
+   "no": "122/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Pikachu ex",
+   "name": {
+    "jp": "ピカチュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/a136f185-4c25-496b-880b-ab2312e14d72.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 395201,
+     "pid": 471356
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-219",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Pikachu ex",
+    "no": "219/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/219/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-123": {
+   "id": "SV8-123",
+   "set": "SV8",
+   "localId": "123",
+   "no": "123/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Palossand ex",
+   "name": {
+    "jp": "シロデスナex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ba501ef3-cd10-4fc2-a68a-63a1bb1b40b6.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418748,
+     "pid": 494902
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-221",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Palossand ex",
+    "no": "221/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/221/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-124": {
+   "id": "SV8-124",
+   "set": "SV8",
+   "localId": "124",
+   "no": "124/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Hydreigon ex",
+   "name": {
+    "jp": "サザンドラex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/335b1d30-08a7-48f5-aec1-53953d6e7c2f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418749,
+     "pid": 494904
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-223",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Hydreigon ex",
+    "no": "223/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/223/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-125": {
+   "id": "SV8-125",
+   "set": "SV8",
+   "localId": "125",
+   "no": "125/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Tatsugiri ex",
+   "name": {
+    "jp": "シャリタツex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ac09458a-c988-402e-96e1-98457d65d286.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418750,
+     "pid": 494905
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-226",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Tatsugiri ex",
+    "no": "226/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/226/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-126": {
+   "id": "SV8-126",
+   "set": "SV8",
+   "localId": "126",
+   "no": "126/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Slaking ex",
+   "name": {
+    "jp": "ケッキングex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ba897b5a-3be4-4e79-90b3-08787690219c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418751,
+     "pid": 494903
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-227",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Slaking ex",
+    "no": "227/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/227/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-127": {
+   "id": "SV8-127",
+   "set": "SV8",
+   "localId": "127",
+   "no": "127/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Cyrano",
+   "name": {
+    "jp": "シアノ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/77ea12e2-6691-4534-85eb-dbd55c6adebb.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 414091,
+     "pid": 490249
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-230",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Cyrano",
+    "no": "230/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/230/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-128": {
+   "id": "SV8-128",
+   "set": "SV8",
+   "localId": "128",
+   "no": "128/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Clemont’s Quick Wit",
+   "name": {
+    "jp": "シトロンの機転",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/0c481917-8fbf-4b7a-afd2-35092b1219f0.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418752,
+     "pid": 494906
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-229",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Clemont’s Quick Wit",
+    "no": "229/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/229/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-129": {
+   "id": "SV8-129",
+   "set": "SV8",
+   "localId": "129",
+   "no": "129/106",
+   "release": "2024-10-18",
+   "rarity": "SR",
+   "en_name": "Jasmine's Gaze",
+   "name": {
+    "jp": "ミカンのまなざし",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/079a4824-cca0-4432-b97d-91480a7e26d5.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 414092,
+     "pid": 490250
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-233",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Jasmine's Gaze",
+    "no": "233/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/233/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-130": {
+   "id": "SV8-130",
+   "set": "SV8",
+   "localId": "130",
+   "no": "130/106",
+   "release": "2024-10-18",
+   "rarity": "SAR",
+   "en_name": "Durant ex",
+   "name": {
+    "jp": "アイアントex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/2d98eac5-6727-49ba-a66a-a1176f1f33e3.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418753,
+     "pid": 494909
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-236",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Durant ex",
+    "no": "236/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/236/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-131": {
+   "id": "SV8-131",
+   "set": "SV8",
+   "localId": "131",
+   "no": "131/106",
+   "release": "2024-10-18",
+   "rarity": "SAR",
+   "en_name": "Milotic ex",
+   "name": {
+    "jp": "ミロカロスex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/ecc95fda-aa7e-4d17-bd5d-695526167590.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 408331,
+     "pid": 484484
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-237",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Milotic ex",
+    "no": "237/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/237/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-132": {
+   "id": "SV8-132",
+   "set": "SV8",
+   "localId": "132",
+   "no": "132/106",
+   "release": "2024-10-18",
+   "rarity": "SAR",
+   "en_name": "Pikachu ex",
+   "name": {
+    "jp": "ピカチュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/8c2d34aa-dab1-4c89-b51c-5dd44b8eaca6.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 408333,
+     "pid": 484492
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-238",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Pikachu ex",
+    "no": "238/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/238/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-133": {
+   "id": "SV8-133",
+   "set": "SV8",
+   "localId": "133",
+   "no": "133/106",
+   "release": "2024-10-18",
+   "rarity": "SAR",
+   "en_name": "Hydreigon ex",
+   "name": {
+    "jp": "サザンドラex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/d854d63e-6951-4cb1-b107-ac50c7d3d632.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 413158,
+     "pid": 489317
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-240",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Hydreigon ex",
+    "no": "240/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/240/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-134": {
+   "id": "SV8-134",
+   "set": "SV8",
+   "localId": "134",
+   "no": "134/106",
+   "release": "2024-10-18",
+   "rarity": "SAR",
+   "en_name": "Clemont’s Quick Wit",
+   "name": {
+    "jp": "シトロンの機転",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e4892d05-c3fc-4abd-be3f-65acab6994fe.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418754,
+     "pid": 494907
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-243",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Clemont’s Quick Wit",
+    "no": "243/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/243/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-135": {
+   "id": "SV8-135",
+   "set": "SV8",
+   "localId": "135",
+   "no": "135/106",
+   "release": "2024-10-18",
+   "rarity": "SAR",
+   "en_name": "Jasmine's Gaze",
+   "name": {
+    "jp": "ミカンのまなざし",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/8886e9c1-616d-49f3-83fa-861842d7aa50.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 416951,
+     "pid": 493111
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-245",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Jasmine's Gaze",
+    "no": "245/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/245/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-136": {
+   "id": "SV8-136",
+   "set": "SV8",
+   "localId": "136",
+   "no": "136/106",
+   "release": "2024-10-18",
+   "rarity": "UR",
+   "en_name": "Pikachu ex",
+   "name": {
+    "jp": "ピカチュウex",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/627c8fe6-8987-4f59-8545-7fbb9fea33ba.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418755,
+     "pid": 494931
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-247",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Pikachu ex",
+    "no": "247/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/247/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-137": {
+   "id": "SV8-137",
+   "set": "SV8",
+   "localId": "137",
+   "no": "137/106",
+   "release": "2024-10-18",
+   "rarity": "UR",
+   "en_name": "Night Stretcher",
+   "name": {
+    "jp": "夜のタンカ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/2318ea70-c385-4260-9c0b-3ff50956a513.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418756,
+     "pid": 494912
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-251",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Night Stretcher",
+    "no": "251/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/251/low.webp",
+    "verified": true
+   }
+  },
+  "SV8-138": {
+   "id": "SV8-138",
+   "set": "SV8",
+   "localId": "138",
+   "no": "138/106",
+   "release": "2024-10-18",
+   "rarity": "UR",
+   "en_name": "Gravity Mountain",
+   "name": {
+    "jp": "グラビティーマウンテン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/39995907-fa82-4580-be90-ef46b7641793.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 418757,
+     "pid": 494908
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv08-250",
+    "set": "sv08",
+    "setName": "Surging Sparks",
+    "name": "Gravity Mountain",
+    "no": "250/191",
+    "image": "https://assets.tcgdex.net/en/sv/sv08/250/low.webp",
+    "verified": true
+   }
+  },
+  "SV11W-087": {
+   "id": "SV11W-087",
+   "set": "SV11W",
+   "localId": "087",
+   "no": "087/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Sewaddle",
+   "name": {
+    "jp": "クルミル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/6c2839ec-6b0d-4026-8bb6-3147b020ea4d.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608534,
+     "pid": 704549
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-087",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Sewaddle",
+    "no": "087/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/087/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-088": {
+   "id": "SV11W-088",
+   "set": "SV11W",
+   "localId": "088",
+   "no": "088/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Swadloon",
+   "name": {
+    "jp": "クルマユ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/a11cbb19-34b8-4773-8d56-84f751f48d2e.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608535,
+     "pid": 704550
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-088",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Swadloon",
+    "no": "088/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/088/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-089": {
+   "id": "SV11W-089",
+   "set": "SV11W",
+   "localId": "089",
+   "no": "089/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Leavanny",
+   "name": {
+    "jp": "ハハコモリ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/a7bf8611-e840-4494-bc15-478127b1376d.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 606689,
+     "pid": 702520
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-089",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Leavanny",
+    "no": "089/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/089/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-090": {
+   "id": "SV11W-090",
+   "set": "SV11W",
+   "localId": "090",
+   "no": "090/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Cottonee",
+   "name": {
+    "jp": "モンメン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/b708a636-8efa-4650-98cc-bc3d1871a1ea.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608536,
+     "pid": 704551
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-090",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Cottonee",
+    "no": "090/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/090/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-091": {
+   "id": "SV11W-091",
+   "set": "SV11W",
+   "localId": "091",
+   "no": "091/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Deerling",
+   "name": {
+    "jp": "シキジカ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/7e2353c1-f332-453f-905d-78dfe8a376bd.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608537,
+     "pid": 704552
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-091",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Deerling",
+    "no": "091/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/091/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-092": {
+   "id": "SV11W-092",
+   "set": "SV11W",
+   "localId": "092",
+   "no": "092/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Sawsbuck",
+   "name": {
+    "jp": "メブキジカ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/936feb38-a37b-4dc7-987a-6cbaaa97d670.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608538,
+     "pid": 704553
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-092",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Sawsbuck",
+    "no": "092/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/092/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-093": {
+   "id": "SV11W-093",
+   "set": "SV11W",
+   "localId": "093",
+   "no": "093/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Shelmet",
+   "name": {
+    "jp": "チョボマキ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/c3b0d6b6-ce9b-4e28-8def-f111116d83ad.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608539,
+     "pid": 704554
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-093",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Shelmet",
+    "no": "093/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/093/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-094": {
+   "id": "SV11W-094",
+   "set": "SV11W",
+   "localId": "094",
+   "no": "094/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Accelgor",
+   "name": {
+    "jp": "アギルダー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/0fb8d01b-5bbb-4c06-a1b6-666ee8338ff6.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608540,
+     "pid": 704555
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-094",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Accelgor",
+    "no": "094/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/094/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-095": {
+   "id": "SV11W-095",
+   "set": "SV11W",
+   "localId": "095",
+   "no": "095/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Virizion",
+   "name": {
+    "jp": "ビリジオン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/b002bed1-33ca-4337-8cf4-e14c2919614f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608541,
+     "pid": 704556
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-095",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Virizion",
+    "no": "095/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/095/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-096": {
+   "id": "SV11W-096",
+   "set": "SV11W",
+   "localId": "096",
+   "no": "096/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Tepig",
+   "name": {
+    "jp": "ポカブ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/cf931f0a-b187-4878-95b5-5e23a9141900.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 584795,
+     "pid": 677740
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-096",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Tepig",
+    "no": "096/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/096/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-097": {
+   "id": "SV11W-097",
+   "set": "SV11W",
+   "localId": "097",
+   "no": "097/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Pignite",
+   "name": {
+    "jp": "チャオブー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/8b5ed403-1af6-41eb-9e54-dbd0df627727.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 584796,
+     "pid": 677741
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-097",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Pignite",
+    "no": "097/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/097/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-098": {
+   "id": "SV11W-098",
+   "set": "SV11W",
+   "localId": "098",
+   "no": "098/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Emboar",
+   "name": {
+    "jp": "エンブオー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/6ef761dc-ef20-4622-8bec-2d55b2b6359c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 584797,
+     "pid": 677742
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-098",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Emboar",
+    "no": "098/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/098/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-099": {
+   "id": "SV11W-099",
+   "set": "SV11W",
+   "localId": "099",
+   "no": "099/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Pansear",
+   "name": {
+    "jp": "バオップ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e5c07e01-4d9a-4a3c-a8ef-5867cf742458.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608542,
+     "pid": 704557
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-099",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Pansear",
+    "no": "099/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/099/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-100": {
+   "id": "SV11W-100",
+   "set": "SV11W",
+   "localId": "100",
+   "no": "100/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Simisear",
+   "name": {
+    "jp": "バオッキー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/10f9cd72-0340-42bb-9788-7ba0d73c1a79.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608543,
+     "pid": 704558
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-100",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Simisear",
+    "no": "100/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/100/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-101": {
+   "id": "SV11W-101",
+   "set": "SV11W",
+   "localId": "101",
+   "no": "101/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Heatmor",
+   "name": {
+    "jp": "クイタラン",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e410d7a5-f6e4-4182-a05e-ef6f4bbe327c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608544,
+     "pid": 704559
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-104",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Heatmor",
+    "no": "104/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/104/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-102": {
+   "id": "SV11W-102",
+   "set": "SV11W",
+   "localId": "102",
+   "no": "102/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Oshawott",
+   "name": {
+    "jp": "ミジュマル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/fc594b86-45a2-4a5e-ab16-a53768b270bc.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 584798,
+     "pid": 677743
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-105",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Oshawott",
+    "no": "105/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/105/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-103": {
+   "id": "SV11W-103",
+   "set": "SV11W",
+   "localId": "103",
+   "no": "103/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Dewott",
+   "name": {
+    "jp": "フタチマル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/bf4c1c29-7857-4df1-b307-6f23e7f2d8bb.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 584799,
+     "pid": 677744
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-106",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Dewott",
+    "no": "106/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/106/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-104": {
+   "id": "SV11W-104",
+   "set": "SV11W",
+   "localId": "104",
+   "no": "104/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Samurott",
+   "name": {
+    "jp": "ダイケンキ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/6a06d578-7a7d-4d93-81fc-86d11bbfda04.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 584800,
+     "pid": 677745
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-107",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Samurott",
+    "no": "107/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/107/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-105": {
+   "id": "SV11W-105",
+   "set": "SV11W",
+   "localId": "105",
+   "no": "105/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Basculin",
+   "name": {
+    "jp": "バスラオ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/dac84b3c-5375-4cbf-a909-86fc39afef17.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608545,
+     "pid": 704560
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-108",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Basculin",
+    "no": "108/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/108/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-106": {
+   "id": "SV11W-106",
+   "set": "SV11W",
+   "localId": "106",
+   "no": "106/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Ducklett",
+   "name": {
+    "jp": "コアルヒー",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/e8b4f571-de58-424f-820f-6d5d199d3868.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608546,
+     "pid": 704561
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-109",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Ducklett",
+    "no": "109/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/109/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-107": {
+   "id": "SV11W-107",
+   "set": "SV11W",
+   "localId": "107",
+   "no": "107/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Swanna",
+   "name": {
+    "jp": "スワンナ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/28bfb3e1-8bbd-413d-99d5-ed624ec1594a.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608547,
+     "pid": 704562
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-110",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Swanna",
+    "no": "110/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/110/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-108": {
+   "id": "SV11W-108",
+   "set": "SV11W",
+   "localId": "108",
+   "no": "108/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Vanillite",
+   "name": {
+    "jp": "バニプッチ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/330c2f78-257f-4c9b-9906-be0e96d1fda6.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608548,
+     "pid": 704563
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-111",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Vanillite",
+    "no": "111/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/111/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-109": {
+   "id": "SV11W-109",
+   "set": "SV11W",
+   "localId": "109",
+   "no": "109/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Vanillish",
+   "name": {
+    "jp": "バニリッチ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/0fc9120c-f09d-4e2a-b8fe-05954d93043f.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608549,
+     "pid": 704564
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-112",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Vanillish",
+    "no": "112/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/112/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-110": {
+   "id": "SV11W-110",
+   "set": "SV11W",
+   "localId": "110",
+   "no": "110/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Vanilluxe",
+   "name": {
+    "jp": "バイバニラ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/2b6d7ae7-4b82-4944-a20e-164b88a187ee.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608550,
+     "pid": 704565
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-113",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Vanilluxe",
+    "no": "113/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/113/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-111": {
+   "id": "SV11W-111",
+   "set": "SV11W",
+   "localId": "111",
+   "no": "111/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Blitzle",
+   "name": {
+    "jp": "シママ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/000eb4a6-8f0d-4980-9021-a4416ce2d835.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608551,
+     "pid": 704566
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-114",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Blitzle",
+    "no": "114/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/114/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-112": {
+   "id": "SV11W-112",
+   "set": "SV11W",
+   "localId": "112",
+   "no": "112/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Zebstrika",
+   "name": {
+    "jp": "ゼブライカ",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/072d420d-d362-473b-bf9e-7d7326654f5c.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608552,
+     "pid": 704567
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-115",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Zebstrika",
+    "no": "115/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/115/low.webp",
+    "verified": false
+   }
+  },
+  "SV11W-113": {
+   "id": "SV11W-113",
+   "set": "SV11W",
+   "localId": "113",
+   "no": "113/086",
+   "release": "2025-06-06",
+   "rarity": "AR",
+   "en_name": "Joltik",
+   "name": {
+    "jp": "バチュル",
+    "tw": null
+   },
+   "image": {
+    "jp": "https://cdn.snkrdunk.com/upload_bg_removed/b6b1404c-f51f-491f-a739-77f9a6630ffe.webp",
+    "tw": null
+   },
+   "snk": {
+    "jp": {
+     "aid": 608553,
+     "pid": 704568
+    }
+   },
+   "added": "2026-12-04",
+   "en": {
+    "id": "sv10.5w-116",
+    "set": "sv10.5w",
+    "setName": "White Flare",
+    "name": "Joltik",
+    "no": "116/086",
+    "image": "https://assets.tcgdex.net/en/sv/sv10.5w/116/low.webp",
+    "verified": false
+   }
   }
  }
 }
