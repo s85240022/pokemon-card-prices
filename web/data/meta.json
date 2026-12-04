@@ -1,0 +1,13 @@
+{
+ "updated": "2026-12-03T14:12+08:00",
+ "rates": {
+  "JPY": 0.20485,
+  "USD": 32.9539
+ },
+ "cards": 40,
+ "requests": {
+  "open.er-api.com": 1,
+  "api.tcgdex.net": 64,
+  "snkrdunk.com": 322
+ }
+}

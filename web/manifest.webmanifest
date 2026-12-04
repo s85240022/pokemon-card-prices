@@ -1,0 +1,16 @@
+{
+  "name": "卡價圖鑑",
+  "short_name": "卡價圖鑑",
+  "description": "寶可夢卡牌繁中、日版、美版的裸卡與 PSA 價格查詢",
+  "lang": "zh-Hant-TW",
+  "start_url": "./#cards",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EDF0F5",
+  "theme_color": "#151A29",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

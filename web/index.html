@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>卡價圖鑑</title>
+<meta name="description" content="寶可夢卡牌繁中、日版、美版的裸卡與 PSA 價格查詢">
+<meta name="theme-color" content="#151A29">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in gut">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>卡價圖鑑</div>
+    <nav class="nav" aria-label="主選單">
+      <a href="#cards" data-view="cards">查價</a>
+      <a href="#collection" data-view="collection">我的收藏</a>
+      <a href="#settings" data-view="settings">設定與資料來源</a>
+    </nav>
+    <div class="cur-toggle"><span class="lbl">顯示幣別</span>
+      <div class="seg" id="curSeg"><button type="button" data-cur="twd">台幣</button><button type="button" data-cur="orig">原幣</button></div>
+    </div>
+  </div>
+</header>
+
+<main class="gut">
+  <section id="view-cards">
+    <div class="status" id="status">載入卡價資料中…</div>
+    <div class="toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="搜尋中文、日文、英文卡名或卡號，例如：噴火龍、Umbreon、217/187" aria-label="搜尋卡牌" autocomplete="off">
+      </div>
+      <div class="vchips" role="group" aria-label="主要顯示版本" id="vchips">
+        <button type="button" class="vchip" data-r="tw"><span class="dot tw"></span>繁中</button>
+        <button type="button" class="vchip" data-r="jp"><span class="dot jp"></span>日版</button>
+        <button type="button" class="vchip" data-r="en"><span class="dot en"></span>美版</button>
+      </div>
+      <select id="setSel" aria-label="系列"><option value="">全部系列</option></select>
+      <select id="rar" aria-label="稀有度"><option value="">全部稀有度</option></select>
+      <select id="sort" aria-label="排序">
+        <option value="raw">裸卡價 高→低</option>
+        <option value="psa10">PSA 10 價 高→低</option>
+        <option value="up">7 天漲幅最大</option>
+        <option value="down">7 天跌幅最大</option>
+        <option value="new">最新系列優先</option>
+      </select>
+    </div>
+    <div class="layout">
+      <div>
+        <div class="grid" id="grid"></div>
+        <div class="more-wrap"><button class="btn ghost" type="button" id="more" hidden>顯示更多</button></div>
+      </div>
+      <aside class="detail" id="detail" aria-label="卡牌價格明細"><div class="d-body"><p class="note">點選左邊任一張卡，查看三個版本的價格與走勢。</p></div></aside>
+    </div>
+  </section>
+
+  <section id="view-collection" hidden>
+    <h1 class="page-h">我的收藏</h1>
+    <p class="page-sub">依每天更新的價格自動計算市值。收藏只存在這台裝置的瀏覽器裡，換手機或清除瀏覽資料會不見，記得用下方按鈕備份。</p>
+    <div id="collBody"></div>
+  </section>
+
+  <section id="view-settings" hidden>
+    <h1 class="page-h">設定與資料來源</h1>
+    <p class="page-sub" id="updLine"></p>
+    <div class="cols">
+      <div class="panel">
+        <h3>匯率（每天自動更新）</h3>
+        <dl class="kv" id="rateList"></dl>
+        <h3 style="margin-top:18px">鑑定試算</h3>
+        <form class="form-grid" id="feeForm">
+          <label for="rFee">PSA 鑑定費（每張，含運費、台幣）<input id="rFee" type="number" step="50" min="0"></label>
+          <div><button class="btn" type="submit">儲存</button></div>
+        </form>
+      </div>
+      <div class="panel">
+        <h3>價格來源</h3>
+        <div class="tbl-wrap">
+        <table class="src">
+          <thead><tr><th>版本</th><th>裸卡</th><th>PSA / 鑑定卡</th><th>走勢</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dot jp"></span> 日版</td><td>SNKRDUNK 近 30 天實際成交中位數（A 品）</td><td>SNKRDUNK 成交：PSA10、PSA9、BGS9.5</td><td>SNKRDUNK 每日行情</td></tr>
+            <tr><td><span class="dot tw"></span> 繁中</td><td>露天「中文版」刊登價中位數</td><td>露天「中文版 PSA10」刊登價中位數</td><td>本系統每日紀錄</td></tr>
+            <tr><td><span class="dot en"></span> 美版</td><td>TCGplayer 市場價（經 TCGdex）</td><td>目前沒有免費可靠的來源，暫不提供</td><td>本系統每日紀錄</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="note">卡圖與卡名來自 TCGdex。露天是刊登價（賣家開價），通常比實際成交價高；樣本數少時請當作參考。標示「舊」的價格代表近 30 天沒有成交，顯示的是最後一次行情。</p>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
