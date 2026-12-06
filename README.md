@@ -50,4 +50,5 @@ python -m http.server 8000 --directory web
 
 - 追蹤更早的系列：改 `config.py` 的 `MIN_RELEASE`。
 - 美版對應錯誤：在 `config.py` 的 `CARD_OVERRIDES` 指定，例如 `{"SV8a-217": {"en": "sv08.5-161"}}`。
+- 網頁發布失敗（deploy 出現紅叉）：不要按 Re-run，改到 Actions →「每日更新卡價並部署」→ Run workflow，勾選「只重新發布網頁，不抓價」。
 - 只重抓某張卡：`python scraper\update.py --only SV8a-217 --catalog-new 0`
