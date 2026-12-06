@@ -11,6 +11,10 @@ on:
       catalog_new:
         description: "這次最多新增幾張卡到目錄（空白＝用 config.py 設定）"
         required: false
+      deploy_only:
+        description: "只重新發布網頁，不抓價（部署失敗時用）"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["web/**"]
@@ -26,7 +30,7 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' && inputs.deploy_only != true
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
