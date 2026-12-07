@@ -105,9 +105,14 @@ def update_card(c: Client, e: dict, st: dict, fx: dict, weekly: bool, today: str
     # 沒有繁中卡名時只用「卡號 中文」搜尋；同總數的系列有好幾個時，標題要含系列代號才算
     tw_name = e["name"].get("tw")
     total = e["no"].split("/")[1]
+    # 繁中價合理上限：日版行情換成台幣的 5 倍；沒有日版行情時用固定上限
+    jp_raw, jp_psa10 = p["jp"].get("raw"), p["jp"].get("psa10")
+    max_raw = max(jp_raw * fx["JPY"] * 5, 500) if jp_raw else 200_000
+    max_psa10 = max(jp_psa10 * fx["JPY"] * 5, 2000) if jp_psa10 else max_raw * 10
     try:
         r = ruten.tw_prices(c, tw_name, e["no"], set_code=e["set"],
-                            require_set=not tw_name and total in AMBIGUOUS_TOTALS)
+                            require_set=not tw_name and total in AMBIGUOUS_TOTALS,
+                            max_raw=max_raw, max_psa10=max_psa10)
         for g in ("raw", "psa10"):
             p["tw"][g], n["tw"][g] = r[g], r[f"{g}_n"]
             h["tw"][g] = put_point(h["tw"].get(g, []), today, r[g])

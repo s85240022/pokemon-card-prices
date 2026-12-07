@@ -99,7 +99,8 @@ def tw_queries(tw_name: str | None, number: str, set_code: str) -> list[str]:
 
 
 def tw_prices(c: Client, tw_name: str | None, number: str, set_code: str = "",
-              require_set: bool = False) -> dict:
+              require_set: bool = False, max_raw: float | None = None,
+              max_psa10: float | None = None) -> dict:
     """繁中版：裸卡與 PSA 10（台幣）。
     同一個卡號（例如 110/080）可能屬於好幾個系列，所以標題必須含繁中卡名或系列代號；
     沒有繁中卡名、而且卡號會撞的時候（require_set=True），一定要有系列代號。"""
@@ -118,10 +119,13 @@ def tw_prices(c: Client, tw_name: str | None, number: str, set_code: str = "",
             continue
         if not _ZH.search(n) or _NOT_TW.search(n):
             continue
+        # 遠高於日版行情的刊登（例如 8509999）是「只展示不賣」的假價格
         if _PSA10.search(n):
-            psa10.append(it["price"])
+            if not max_psa10 or it["price"] <= max_psa10:
+                psa10.append(it["price"])
         elif not _GRADED.search(n):
-            raw.append(it["price"])
+            if not max_raw or it["price"] <= max_raw:
+                raw.append(it["price"])
     r, rn = _robust_median(raw)
     p, pn = _robust_median(psa10)
     return {"raw": r, "raw_n": rn, "psa10": p, "psa10_n": pn}
