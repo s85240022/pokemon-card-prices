@@ -43,8 +43,10 @@ function fmtChg(x) {
   return `<span class="chg ${x > 0 ? 'up' : 'down'}">${x > 0 ? '▲' : '▼'} ${Math.abs(x * 100).toFixed(1)}%</span>`;
 }
 const cname = c => c.name.tw || c.name.jp || c.name.en || c.id;
+const boxName = c => c.setName.tw || c.setName.jp || c.set;
 const setLabel = (c, r) => r === 'en' ? (c.setName.en ? `${c.setName.en} · ${c.enNo}` : '沒有對應的美版')
   : `${(r === 'tw' ? c.setName.tw : c.setName.jp) || c.setName.jp || c.set} · ${c.no}`;
+const gridLabel = (c, r) => r === 'en' ? setLabel(c, r) : `${boxName(c)} · ${c.no}`;
 
 function imgFor(c, pref) {
   const order = [pref, 'jp', 'tw', 'en'];
@@ -91,7 +93,7 @@ function renderGrid() {
   $('#grid').innerHTML = shown.length ? shown.map(c => `
   <button type="button" class="tile" data-id="${esc(c.id)}" aria-current="${c.id === UI.sel}">
     ${thumb(c, r)}
-    <div style="min-width:0"><div class="t-name">${esc(cname(c))}</div><div class="t-set">${esc(setLabel(c, r))}${c.rarity ? ' · ' + esc(c.rarity) : ''}</div></div>
+    <div style="min-width:0"><div class="t-name">${esc(cname(c))}</div><div class="t-set">${esc(gridLabel(c, r))}${c.rarity ? ' · ' + esc(c.rarity) : ''}</div></div>
     <div class="t-prices">
       <div><span>${REG[r].short} 裸卡</span><b>${fmtMain(price(c, r, 'raw'), r)}</b></div>
       <div><span>PSA 10</span><b>${fmtMain(price(c, r, 'psa10'), r)}</b></div>
@@ -146,6 +148,7 @@ function renderDetail() {
       <div style="min-width:0">
         <h2>${esc(cname(c))}</h2>
         <div class="d-alt">${names}</div>
+        <div class="d-box"><span>收錄卡盒</span><b>擴充包「${esc(boxName(c))}」</b></div>
         <div class="chips">${c.rarity ? `<span class="chip rar">${esc(c.rarity)}</span>` : ''}<span class="chip">${esc(c.set)} · ${esc(c.release.slice(0, 7))}</span>${c.enNo && !c.enVerified ? '<span class="chip" title="美版對應是用卡名自動比對，可能有誤">美版對應未確認</span>' : ''}</div>
         <div class="sets">${sets}</div>
       </div>

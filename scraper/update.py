@@ -154,7 +154,7 @@ def export(cat: dict, state: dict, fx: dict, stats: dict) -> None:
         out.append({
             "id": cid, "set": e["set"], "no": e["no"], "rarity": e.get("rarity"), "release": e["release"],
             "name": {"tw": e["name"].get("tw"), "jp": e["name"].get("jp"), "en": e.get("en_name")},
-            "setName": {"tw": (s.get("name") or {}).get("tw"), "jp": (s.get("name") or {}).get("jp"),
+            "setName": {"tw": (s.get("name") or {}).get("tw") or config.TW_SET_NAMES.get(e["set"]), "jp": (s.get("name") or {}).get("jp"),
                         "en": en["setName"] if en else None},
             "enNo": en["no"] if en else None,
             "enVerified": en.get("verified") if en else None,

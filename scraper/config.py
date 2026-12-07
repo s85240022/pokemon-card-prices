@@ -39,5 +39,20 @@ EN_SET_OVERRIDES: dict[str, list[str]] = {}
 # 單張卡的手動指定，例如 {"SV8a-217": {"en": "sv08.5-161"}}；填 None 表示沒有美版
 CARD_OVERRIDES: dict[str, dict] = {}
 
+# 繁中卡盒名稱（TCGdex 沒有的系列才需要填），名稱取自台灣官方網站 asia.pokemon-card.com/tw/products/
+TW_SET_NAMES: dict[str, str] = {
+    "SV11B": "漆黑伏特",
+    "SV11W": "純白閃焰",
+    "M1L": "超級勇氣",
+    "M1S": "超級交響樂",
+    "M2": "烈獄狂火X",
+    "M2a": "超級進化夢想ex",
+    "M3": "虛無歸零",
+    "M4": "忍者飛旋",
+    "M5": "深淵之瞳",
+    "M6": "綠寶石風暴",
+    "M6a": "30th CELEBRATION",
+}
+
 # 日版發售後，美版通常在這個天數內推出
 EN_RELEASE_WINDOW_DAYS = (-30, 330)
