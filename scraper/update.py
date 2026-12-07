@@ -30,6 +30,9 @@ TW_TZ = timezone(timedelta(hours=8))
 
 log = logging.getLogger("update")
 
+# 卡號分母（例如 /063）同時屬於好幾個系列時，只靠卡號搜尋會混到別的系列；main() 啟動時算出來
+AMBIGUOUS_TOTALS: set[str] = set()
+
 
 def read_json(p: Path, default):
     try:
@@ -99,15 +102,17 @@ def update_card(c: Client, e: dict, st: dict, fx: dict, weekly: bool, today: str
                 h["jp"][g] = [[d, round(v)] for d, v in pts]
 
     # 繁中版：露天刊登價
+    # 沒有繁中卡名時只用「卡號 中文」搜尋；同總數的系列有好幾個時，標題要含系列代號才算
     tw_name = e["name"].get("tw")
-    if tw_name:
-        try:
-            r = ruten.tw_prices(c, tw_name, e["no"])
-            for g in ("raw", "psa10"):
-                p["tw"][g], n["tw"][g] = r[g], r[f"{g}_n"]
-                h["tw"][g] = put_point(h["tw"].get(g, []), today, r[g])
-        except HttpError as ex:
-            errors.append(f"ruten tw: {ex}")
+    total = e["no"].split("/")[1]
+    try:
+        r = ruten.tw_prices(c, tw_name, e["no"], set_code=e["set"],
+                            require_set=not tw_name and total in AMBIGUOUS_TOTALS)
+        for g in ("raw", "psa10"):
+            p["tw"][g], n["tw"][g] = r[g], r[f"{g}_n"]
+            h["tw"][g] = put_point(h["tw"].get(g, []), today, r[g])
+    except HttpError as ex:
+        errors.append(f"ruten tw: {ex}")
 
     # 美版：TCGplayer 市場價（PSA 10 目前沒有免費可靠來源，先不抓）
     en = e.get("en")
@@ -187,7 +192,13 @@ def main() -> int:
         added = catalog.build(c, cat, args.catalog_new)
         log.info("卡片目錄新增 %d 張，共 %d 張", added, len(cat["cards"]))
         catalog.retry_missing_en(c, cat)
+        log.info("補上繁中卡名 %d 張", catalog.fill_tw_names(c, cat))
         write_json(CATALOG_FILE, cat, pretty=True)
+
+    totals: dict[str, set] = {}
+    for e in cat["cards"].values():
+        totals.setdefault(e["no"].split("/")[1], set()).add(e["set"])
+    AMBIGUOUS_TOTALS.update(t for t, sets in totals.items() if len(sets) > 1)
 
     ids = list(cat["cards"])
     if args.only:

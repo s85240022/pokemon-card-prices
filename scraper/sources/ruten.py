@@ -6,7 +6,7 @@ from __future__ import annotations
 import re
 import statistics
 
-from net import Client
+from net import Client, HttpError
 
 SEARCH = "https://rtapi.ruten.com.tw/api/search/v3/index.php/core/prod"
 PROD = "https://rtapi.ruten.com.tw/api/prod/v2/index.php/prod"
@@ -28,7 +28,12 @@ def listings(c: Client, query: str, limit: int = 40) -> list[dict]:
     ids = [r["Id"] for r in (s.get("Rows") or []) if r.get("Id")]
     if not ids:
         return []
-    items = c.get(PROD, params={"id": ",".join(ids)}, headers=HEADERS)
+    try:
+        items = c.get(PROD, params={"id": ",".join(ids)}, headers=HEADERS)
+    except HttpError as e:
+        if e.status == 404:  # 搜尋結果裡的商品剛好下架時，露天會整批回 404
+            return []
+        raise
     out = []
     for x in items or []:
         pr = x.get("PriceRange") or []
@@ -49,9 +54,14 @@ def listings(c: Client, query: str, limit: int = 40) -> list[dict]:
     return out
 
 
-def _has_number(name: str, number: str) -> bool:
+def _has_number(name: str, number: str, set_code: str = "") -> bool:
+    """標題要有完整卡號（078/063），或「系列代號 + 編號」（M1L 078）。"""
     a, b = number.split("/")
-    return re.search(rf"(?<!\d)0*{int(a)}\s*/\s*0*{int(b)}(?!\d)", name) is not None
+    if re.search(rf"(?<!\d)0*{int(a)}\s*/\s*0*{int(b)}(?!\d)", name):
+        return True
+    return bool(set_code) and re.search(
+        rf"(?<![A-Za-z0-9]){re.escape(set_code)}(?![A-Za-z0-9])\W{{0,3}}(?:[A-Za-z]\W{{1,3}})?0*{int(a)}(?![\d/])",
+        name, re.I) is not None
 
 
 MIN_SAMPLES = 2  # 刊登價只有 1 筆時太容易失真，不採用
@@ -62,8 +72,8 @@ def _robust_median(values: list[float]) -> tuple[float | None, int]:
         return None, len(values)
     m = statistics.median(values)
     kept = [v for v in values if m / 3 <= v <= m * 3]
-    if not kept:
-        return None, 0
+    if len(kept) < MIN_SAMPLES:  # 去掉離群值後剩不到 2 筆，例如一筆正常價 + 一筆 650999 亂標價
+        return None, len(kept)
     return round(statistics.median(kept), 2), len(kept)
 
 
@@ -77,13 +87,34 @@ def _merged(c: Client, queries: list[str]) -> list[dict]:
     return out
 
 
-def tw_prices(c: Client, tw_name: str, number: str) -> dict:
-    """繁中版：裸卡與 PSA 10（台幣）。"""
-    items = _merged(c, [f"{tw_name} {number}", f"{number} 中文"])
+def _squash(s: str) -> str:
+    return re.sub(r"[\s<>＜＞()（）\[\]【】]", "", s).lower()
+
+
+def tw_queries(tw_name: str | None, number: str, set_code: str) -> list[str]:
+    """兩組關鍵字：完整卡號（110/080）和「系列代號 + 卡名」（很多賣家只寫 M2 110）。"""
+    if tw_name:
+        return [f"{tw_name} {number} 中文", f"{set_code} {tw_name} 中文"]
+    return [f"{number} 中文", f"{set_code} {number.split('/')[0]} 中文"]
+
+
+def tw_prices(c: Client, tw_name: str | None, number: str, set_code: str = "",
+              require_set: bool = False) -> dict:
+    """繁中版：裸卡與 PSA 10（台幣）。
+    同一個卡號（例如 110/080）可能屬於好幾個系列，所以標題必須含繁中卡名或系列代號；
+    沒有繁中卡名、而且卡號會撞的時候（require_set=True），一定要有系列代號。"""
+    items = _merged(c, tw_queries(tw_name, number, set_code))
+    set_re = re.compile(rf"(?<![A-Za-z0-9]){re.escape(set_code)}(?![A-Za-z0-9])", re.I) if set_code else None
+    key = _squash(tw_name) if tw_name else None
     raw, psa10 = [], []
     for it in items:
         n = it["name"]
-        if it["currency"] != "TWD" or not _has_number(n, number) or _JUNK.search(n):
+        if it["currency"] != "TWD" or not _has_number(n, number, set_code) or _JUNK.search(n):
+            continue
+        has_set = bool(set_re and set_re.search(n))
+        if key and not (key in _squash(n) or has_set):
+            continue
+        if require_set and not has_set:
             continue
         if not _ZH.search(n) or _NOT_TW.search(n):
             continue

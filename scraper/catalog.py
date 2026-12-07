@@ -136,6 +136,61 @@ def _map_snkrdunk(c: Client, set_id: str, local_id: str, number: str) -> dict:
     return found
 
 
+# ---------- 繁中卡名 ----------
+# TCGdex 的繁中資料常常缺少秘稀卡（例如 SV8 只有 1～106 號），但同一隻寶可夢的普卡名稱一樣，
+# 所以用「同系列、同編號的日文名 → 繁中名」建一本對照表，再拿秘稀卡的日文名去查。
+
+_TW_DICT_PATTERN = r"^(SV|S|M)\d"
+
+
+def refresh_tw_names(c: Client, cat: dict) -> dict:
+    names = cat.setdefault("tw_names", {})
+    seen = cat.setdefault("tw_names_sets", {})
+    for s in tcgdex.list_sets(c, "zh-tw"):
+        sid = s["id"]
+        total = (s.get("cardCount") or {}).get("total")
+        if not re.match(_TW_DICT_PATTERN, sid) or seen.get(sid) == total:
+            continue
+        tw = tcgdex.get_set(c, "zh-tw", sid)
+        ja = tcgdex.get_set(c, "ja", sid)
+        if tw and ja:
+            jp_by_no = {x["localId"]: x.get("name") for x in ja.get("cards", [])}
+            for x in tw.get("cards", []):
+                jp = jp_by_no.get(x["localId"])
+                if jp and x.get("name"):
+                    names.setdefault(jp, x["name"])
+        seen[sid] = total
+    return names
+
+
+def _derive_tw(jp: str | None, names: dict) -> str | None:
+    if not jp:
+        return None
+    if names.get(jp):
+        return names[jp]
+    # 超級進化：メガルカリオex → 超級路卡利歐ex、メガリザードンXex → 超級噴火龍X ex
+    m = re.fullmatch(r"メガ(.+?)([XY])?ex", jp)
+    if m:
+        base = names.get(m.group(1)) or names.get(m.group(1) + "ex", "").removesuffix("ex") or None
+        if base:
+            return f"超級{base}{m.group(2)} ex" if m.group(2) else f"超級{base}ex"
+    return None
+
+
+def fill_tw_names(c: Client, cat: dict) -> int:
+    """補上缺少的繁中卡名，回傳補了幾張。"""
+    names = refresh_tw_names(c, cat)
+    filled = 0
+    for e in cat["cards"].values():
+        if e["name"].get("tw"):
+            continue
+        tw = _derive_tw(e["name"].get("jp"), names)
+        if tw:
+            e["name"]["tw"] = tw
+            filled += 1
+    return filled
+
+
 def build(c: Client, cat: dict, max_new: int) -> int:
     """補齊目錄，回傳這次新增的卡片數。"""
     refresh_en_sets(c, cat)
