@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T07:01+08:00",
+ "updated": "2026-12-30T07:06+08:00",
  "rates": {
-  "JPY": 0.2041,
-  "USD": 33.0475
+  "JPY": 0.20368,
+  "USD": 33.1122
  },
  "cards": 1409,
  "requests": {
   "open.er-api.com": 1,
-  "api.tcgdex.net": 652,
-  "snkrdunk.com": 1838,
-  "rtapi.ruten.com.tw": 3541
+  "api.tcgdex.net": 683,
+  "snkrdunk.com": 1921,
+  "rtapi.ruten.com.tw": 3551
  }
 }
